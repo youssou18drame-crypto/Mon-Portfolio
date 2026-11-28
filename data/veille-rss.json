@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T07:54:18.829050+00:00",
+  "updated_at": "2026-11-28T20:09:11.026468+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "L’IA, tremblement de terre dans les formations de création littéraire : « Dans quelle mesure l’utiliser me dépossède de mon œuvre ? »",
-      "url": "https://www.lemonde.fr/campus/article/2026/11/28/l-ia-tremblement-de-terre-dans-les-formations-de-creation-litteraire-dans-quelle-mesure-l-utiliser-me-depossede-de-mon-uvre_6816074_4401467.html",
-      "summary": "Alors que les controverses sur l’usage des intelligences artificielles génératives secouent le monde de l’édition, les formations en création littéraire et métiers du livre cherchent leur posture, entre rejet critique et sensibilisation pra",
-      "date": "2026-11-28T06:00:09+00:00",
-      "source": "Le Monde IA",
+      "title": "Une chaîne de restauration rapide offre des pizzas gratuites à ses clients en échange de photos de leurs commandes pour entraîner son intelligence artificielle",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html",
+      "summary": "Des pizzas gratuites en échange d'une photographie de la commande pour entraîner une IA : c'est le deal que propose une grande chaîne de pizzerias. Et les clients se sont bousculés avec des milliers de photographies quelques jours après le ",
+      "date": "2026-11-28T13:00:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Le Pentagone assure que ses systèmes informatiques sont « sûrs et sécurisés », après une possible cyberattaque annoncée par des médias",
-      "url": "https://www.lemonde.fr/international/article/2026/11/28/le-pentagone-assure-que-ses-systemes-informatiques-sont-surs-et-securises-apres-une-possible-cyberattaque-annoncee-par-des-medias_6816072_3210.html",
-      "summary": "L’agence Reuters puis NBC News ont avancé que le cloud de l’armée de l’air avait été piraté, exposant possiblement « des informations militaires sensibles ».",
-      "date": "2026-11-28T05:30:17+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Fuite géante de 2 milliards de mots de passe : le chercheur alerte les Français, « une cible plus rentable » pour les pirates",
+      "url": "https://www.01net.com/actualites/fuite-geante-de-2-milliards-de-mots-de-passe-le-chercheur-alerte-les-francais-une-cible-plus-rentable-pour-les-pirates.html",
+      "summary": "Jeremiah Fowler, le chercheur qui a découvert une base de 2 milliards de mots de passe volés, met en garde les Français. Interrogé par 01net, il assure que la France fait partie des pays qui intéressent le plus les pirates qui ont volé des ",
+      "date": "2026-11-28T11:11:21+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
