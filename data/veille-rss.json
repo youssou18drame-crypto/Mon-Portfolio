@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T20:09:11.026468+00:00",
+  "updated_at": "2026-11-29T07:31:47.990756+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,11 +36,11 @@
   ],
   "articles": [
     {
-      "title": "Une chaîne de restauration rapide offre des pizzas gratuites à ses clients en échange de photos de leurs commandes pour entraîner son intelligence artificielle",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-chaine-de-restauration-rapide-offre-des-pizzas-gratuites-a-ses-clients-en-echange-de-photos-de-leurs-commandes-pour-entrainer-son-intelligence-artificielle-n268865.html",
-      "summary": "Des pizzas gratuites en échange d'une photographie de la commande pour entraîner une IA : c'est le deal que propose une grande chaîne de pizzerias. Et les clients se sont bousculés avec des milliers de photographies quelques jours après le ",
-      "date": "2026-11-28T13:00:00+01:00",
-      "source": "Les Numériques",
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+      "summary": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratég",
+      "date": "2026-11-29T04:00:09+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
