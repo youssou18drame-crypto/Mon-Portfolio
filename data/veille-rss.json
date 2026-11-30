@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:35:12.898576+00:00",
+  "updated_at": "2026-11-30T08:29:04.721085+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "« Écoute-moi bien, crétin » : ce jeu vous transforme en larbin d’une IA tyrannique, persuadée que vous êtes son agent",
-      "url": "https://www.numerama.com/tech/2383165-ecoute-moi-bien-cretin-ce-jeu-vous-transforme-en-larbin-dune-ia-tyrannique-persuadee-que-vous-etes-son-agent.html",
-      "summary": "Dans Worker 755, un vrai modèle d'IA vous donne des ordres en croyant parler à un programme. Libre à vous d'obéir, de bâcler le travail ou de tout détruire.",
-      "date": "2026-11-29T19:10:00+00:00",
-      "source": "Numerama",
+      "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia",
+      "summary": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le recrutement d'ingénieurs et d",
+      "date": "2026-11-30T08:15:00+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Firefox consacre un quart de ses efforts aux failles, sept mois après les 271 trouvées par Mythos",
-      "url": "https://www.01net.com/actualites/firefox-consacre-un-quart-de-ses-efforts-aux-failles-sept-mois-apres-les-271-trouvees-par-mythos.html",
-      "summary": "Les modèles d'Anthropic et d'OpenAI déterrent les failles de Firefox par centaines. Résultat, la chasse aux bugs dévore une part record du temps de ses développeurs, et le patron du navigateur s'en félicite.",
-      "date": "2026-11-29T13:06:51+00:00",
+      "title": "pCloud Pass a été piraté : les données de certains utilisateurs du gestionnaire de mots de passe compromises",
+      "url": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html",
+      "summary": "pCloud Pass a confirmé avoir été victime d’une cyberattaque ayant entraîné l’exposition des adresses mail de certains utilisateurs, tout en assurant que les mots de passe et les données stockées n’ont pas été compromis. Plusieurs zones d’om",
+      "date": "2026-11-30T08:00:41+00:00",
       "source": "01net",
       "topic": "cybersecurite"
     }
