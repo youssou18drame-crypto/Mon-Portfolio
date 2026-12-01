@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:29:04.721085+00:00",
+  "updated_at": "2026-12-01T02:13:29.846191+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "OpenAI accuse Apple de freiner ses projets de terminaux IA",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-apple-de-freiner-ses-projets-de-terminaux-ia",
-      "summary": "Poursuivi par Apple pour détournement présumé de secrets industriels, OpenAI contre-attaque en justice. L'éditeur de ChatGPT accuse le fabricant de l'iPhone de faire pression sur ses fournisseurs, d'entraver le recrutement d'ingénieurs et d",
-      "date": "2026-11-30T08:15:00+00:00",
-      "source": "Le Monde Informatique",
+      "title": "IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau modèle",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+      "summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise californienne, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à une évaluation pour décider d’une éventue",
+      "date": "2026-12-01T01:41:27+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "pCloud Pass a été piraté : les données de certains utilisateurs du gestionnaire de mots de passe compromises",
-      "url": "https://www.01net.com/actualites/gestionnaire-mots-passe-pcloud-pass-victime-cyberattaque.html",
-      "summary": "pCloud Pass a confirmé avoir été victime d’une cyberattaque ayant entraîné l’exposition des adresses mail de certains utilisateurs, tout en assurant que les mots de passe et les données stockées n’ont pas été compromis. Plusieurs zones d’om",
-      "date": "2026-11-30T08:00:41+00:00",
-      "source": "01net",
+      "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
+      "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les",
+      "date": "2026-11-30T14:28:18+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
