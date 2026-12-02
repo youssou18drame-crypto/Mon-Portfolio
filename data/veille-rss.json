@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:13:29.846191+00:00",
+  "updated_at": "2026-12-02T02:40:50.427240+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "IA : Anthropic annonce ralentir de six semaines le rythme de développement de son nouveau modèle",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
-      "summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise californienne, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à une évaluation pour décider d’une éventue",
-      "date": "2026-12-01T01:41:27+00:00",
-      "source": "Le Monde IA",
+      "title": "La Corée du Nord dévoile sa propre intelligence artificielle, elle refuse les questions politiques et prévient les utilisateurs qu'ils seront responsables des c",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/la-coree-du-nord-devoile-sa-propre-intelligence-artificielle-elle-refuse-les-questions-politiques-et-previent-les-utilisateurs-qu-ils-seront-responsables-des-consequences-de-leurs-echanges-n269078.html",
+      "summary": "La Corée du Nord dévoile son intelligence artificielle et forcément, elle n'aime pas trop que l'on aborde certains sujets comme la politique ou encore le climat social. Et attention à ceux qui voudraient resquiller puisque le chatbot affich",
+      "date": "2026-12-01T20:00:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "pCloud Pass victime d'une cyberattaque, des données utilisateurs exposées",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pcloud-pass-victime-d-une-cyberattaque-des-donnees-utilisateurs-exposees",
-      "summary": "L'éditeur suisse pCloud a confirmé une intrusion visant son gestionnaire de mots de passe, après des alertes de connexions inhabituelles reçues par plusieurs utilisateurs. Si les adresses e-mail ont été exposées, l'entreprise assure que les",
-      "date": "2026-11-30T14:28:18+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
+      "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
+      "summary": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements m",
+      "date": "2026-12-01T18:00:03+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
