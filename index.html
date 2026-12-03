@@ -26,20 +26,48 @@
     <script type="application/ld+json">
         {
           "@context": "https://schema.org",
-          "@type": "ProfilePage",
-          "url": "https://youssou-drame.vercel.app/",
-          "mainEntity": {
-            "@type": "Person",
-            "@id": "https://youssou-drame.vercel.app/#profil",
-            "name": "El Hadji Youssou Dramé",
-            "url": "https://youssou-drame.vercel.app/",
-            "image": "https://youssou-drame.vercel.app/photo-profil.jpeg",
-            "description": "Étudiant en BTS SIO option SLAM à MyDigitalSchool et développeur web.",
-            "sameAs": [
-              "https://github.com/youssou18drame-crypto",
-              "https://www.linkedin.com/in/el-hadji-youssou-drame-12022438a/"
-            ]
-          }
+          "@graph": [
+            {
+              "@type": "WebSite",
+              "@id": "https://youssou-drame.vercel.app/#site",
+              "url": "https://youssou-drame.vercel.app/",
+              "name": "Portfolio d’El Hadji Youssou Dramé",
+              "inLanguage": "fr"
+            },
+            {
+              "@type": "ProfilePage",
+              "url": "https://youssou-drame.vercel.app/",
+              "mainEntity": {
+                "@type": "Person",
+                "@id": "https://youssou-drame.vercel.app/#profil",
+                "name": "El Hadji Youssou Dramé",
+                "url": "https://youssou-drame.vercel.app/",
+                "image": "https://youssou-drame.vercel.app/photo-profil.jpeg",
+                "description": "Étudiant en BTS SIO option SLAM à MyDigitalSchool et développeur web.",
+                "sameAs": [
+                  "https://github.com/youssou18drame-crypto",
+                  "https://www.linkedin.com/in/el-hadji-youssou-drame-12022438a/"
+                ]
+              },
+              "@id": "https://youssou-drame.vercel.app/#page-profil",
+              "name": "El Hadji Youssou Dramé | Portfolio BTS SIO SLAM",
+              "inLanguage": "fr",
+              "isPartOf": {
+                "@id": "https://youssou-drame.vercel.app/#site"
+              },
+              "mentions": {
+                "@id": "https://youssou-drame.vercel.app/#projet-mds-avis"
+              }
+            },
+            {
+              "@type": "WebApplication",
+              "@id": "https://youssou-drame.vercel.app/#projet-mds-avis",
+              "name": "MDS Avis",
+              "url": "https://youssou-drame.vercel.app/#projet-mds-avis",
+              "description": "Application web de gestion d’avis étudiants réalisée en BTS SIO SLAM avec Next.js, Express, Prisma et PostgreSQL.",
+              "sameAs": "https://app-sio-frontend.vercel.app"
+            }
+          ]
         }
     </script>
 
