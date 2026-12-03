@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/:document(Convention.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

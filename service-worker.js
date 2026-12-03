@@ -1,8 +1,16 @@
-const CACHE_NAME = "portfolio-eyd-v26";
+const CACHE_NAME = "portfolio-eyd-v27";
 
 const LOCAL_FILES = [
   "./",
   "./index.html",
+  "./competences.html",
+  "./experiences.html",
+  "./parcours.html",
+  "./style.css",
+  "./script.js",
+  "./favicon.webp",
+  "./photo-profil-384.webp",
+  "./photo-profil-768.webp",
   "./style.css?v=27",
   "./script.js?v=10",
   "./manifest.webmanifest",
@@ -47,11 +55,16 @@ self.addEventListener("fetch", event => {
     event.respondWith(
       fetch(event.request)
         .then(response => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put("./index.html", copy));
+          if (response.ok) {
+            const copy = response.clone();
+            event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.put(event.request, copy)));
+          }
           return response;
         })
-        .catch(() => caches.match("./index.html"))
+        .catch(async () => {
+          const cached = await caches.match(event.request, { ignoreSearch: true });
+          return cached || Response.error();
+        })
     );
     return;
   }
