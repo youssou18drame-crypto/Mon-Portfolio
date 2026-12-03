@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T02:40:50.427240+00:00",
+  "updated_at": "2026-12-03T07:29:58.206147+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "La Corée du Nord dévoile sa propre intelligence artificielle, elle refuse les questions politiques et prévient les utilisateurs qu'ils seront responsables des c",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/la-coree-du-nord-devoile-sa-propre-intelligence-artificielle-elle-refuse-les-questions-politiques-et-previent-les-utilisateurs-qu-ils-seront-responsables-des-consequences-de-leurs-echanges-n269078.html",
-      "summary": "La Corée du Nord dévoile son intelligence artificielle et forcément, elle n'aime pas trop que l'on aborde certains sujets comme la politique ou encore le climat social. Et attention à ceux qui voudraient resquiller puisque le chatbot affich",
-      "date": "2026-12-01T20:00:00+01:00",
-      "source": "Les Numériques",
+      "title": "A Suzhou, l’essor des « One Person Company », ou autoentrepreneurs appuyés par l’IA, masque le chômage préoccupant des jeunes",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
+      "summary": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce",
+      "date": "2026-12-03T07:00:10+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Le Canada piraté : les cyberattaques IA frappent désormais les gouvernements",
-      "url": "https://www.01net.com/actualites/le-canada-pirate-les-cyberattaques-ia-frappent-desormais-les-gouvernements.html",
-      "summary": "Le Canada a été victime d’une cyberattaque. Selon Ottawa, les pirates auraient utilisé des outils assistés par l’intelligence artificielle pour compromettre le portail de permis d’exportation. En Suisse et en France, d’autres signalements m",
-      "date": "2026-12-01T18:00:03+00:00",
-      "source": "01net",
+      "title": "\"Le monde cyber a fondamentalement changé\" : sans aide humaine, une IA d'OpenAI a piraté le réseau test le plus coriace du Royaume-Uni",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/le-monde-cyber-a-fondamentalement-change-sans-aide-humaine-une-ia-d-openai-a-pirate-le-reseau-test-le-plus-coriace-du-royaume-uni-n269159.html",
+      "summary": "Les meilleurs experts britanniques ont mis cinq mois à le bâtir, la machine a mis cinq heures à le faire tomber. Ce réseau d'entreprise fictif devait tenir tête aux IA pirates pendant longtemps. Il a cédé dès sa première utilisation, douze ",
+      "date": "2026-12-03T07:30:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
