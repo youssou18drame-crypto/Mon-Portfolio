@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:29:58.206147+00:00",
+  "updated_at": "2026-12-04T07:57:53.795211+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "A Suzhou, l’essor des « One Person Company », ou autoentrepreneurs appuyés par l’IA, masque le chômage préoccupant des jeunes",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/03/a-suzhou-l-essor-des-one-person-company-ou-autoentrepreneurs-appuyes-par-l-ia-masque-le-chomage-preoccupant-des-jeunes_6817834_3234.html",
-      "summary": "De plus en plus de municipalités chinoises misent sur l’IA générative et l’autoentrepreneuriat pour éloigner une jeunesse diplômée du spectre du chômage. Comme à Suzhou, qui finance le bureau, le lit et les « tokens » de ceux optant pour ce",
-      "date": "2026-12-03T07:00:10+00:00",
-      "source": "Le Monde IA",
+      "title": "Free va entraîner son IA avec vos données Freebox et mobile : voici comment dire non",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/free-va-entrainer-son-ia-avec-vos-donnees-freebox-et-mobile-voici-comment-dire-non-n269207.html",
+      "summary": "Votre dernière facture Free cachait une surprise. L'opérateur s'autorise désormais à nourrir ses propres intelligences artificielles avec les données de ses clients Freebox et mobile, sans leur demander la permission. Pour s'y soustraire, a",
+      "date": "2026-12-04T07:30:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "\"Le monde cyber a fondamentalement changé\" : sans aide humaine, une IA d'OpenAI a piraté le réseau test le plus coriace du Royaume-Uni",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/le-monde-cyber-a-fondamentalement-change-sans-aide-humaine-une-ia-d-openai-a-pirate-le-reseau-test-le-plus-coriace-du-royaume-uni-n269159.html",
-      "summary": "Les meilleurs experts britanniques ont mis cinq mois à le bâtir, la machine a mis cinq heures à le faire tomber. Ce réseau d'entreprise fictif devait tenir tête aux IA pirates pendant longtemps. Il a cédé dès sa première utilisation, douze ",
-      "date": "2026-12-03T07:30:00+01:00",
-      "source": "Les Numériques",
+      "title": "Une IA a tenté de pirater Perplexity pour voler des identifiants cloud",
+      "url": "https://www.01net.com/actualites/une-ia-a-tente-de-pirater-perplexity-pour-voler-des-identifiants-cloud.html",
+      "summary": "Entre fin octobre et début novembre, un attaquant toujours inconnu a lancé un agent IA autonome contre l'infrastructure de Perplexity. Il voulait dérober des identifiants cloud pour pouvoir utiliser des modèles IA de pointe. Mais Perplexity",
+      "date": "2026-12-04T06:33:47+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
