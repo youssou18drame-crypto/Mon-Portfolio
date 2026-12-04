@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:57:53.795211+00:00",
+  "updated_at": "2026-12-04T20:54:01.522885+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Free va entraîner son IA avec vos données Freebox et mobile : voici comment dire non",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/free-va-entrainer-son-ia-avec-vos-donnees-freebox-et-mobile-voici-comment-dire-non-n269207.html",
-      "summary": "Votre dernière facture Free cachait une surprise. L'opérateur s'autorise désormais à nourrir ses propres intelligences artificielles avec les données de ses clients Freebox et mobile, sans leur demander la permission. Pour s'y soustraire, a",
-      "date": "2026-12-04T07:30:00+01:00",
-      "source": "Les Numériques",
+      "title": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+      "summary": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Edouard Philippe et Raphaël Glucksmann ont débattu d’intelligence artificielle sur BFM-TV, vendredi 4 décembre, à l’occasion du rendez-vous Adopt AI, au Grand Palais, à Paris.",
+      "date": "2026-12-04T18:17:54+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Une IA a tenté de pirater Perplexity pour voler des identifiants cloud",
-      "url": "https://www.01net.com/actualites/une-ia-a-tente-de-pirater-perplexity-pour-voler-des-identifiants-cloud.html",
-      "summary": "Entre fin octobre et début novembre, un attaquant toujours inconnu a lancé un agent IA autonome contre l'infrastructure de Perplexity. Il voulait dérober des identifiants cloud pour pouvoir utiliser des modèles IA de pointe. Mais Perplexity",
-      "date": "2026-12-04T06:33:47+00:00",
-      "source": "01net",
+      "title": "Cyberattaques en série, les systèmes IT sous pression",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+      "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité ",
+      "date": "2026-12-04T16:31:15+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
