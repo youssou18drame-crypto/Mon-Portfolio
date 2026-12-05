@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T20:54:01.522885+00:00",
+  "updated_at": "2026-12-05T07:52:06.837158+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Présidentielle 2027 : les candidats s’accordent sur le besoin d’une IA « souveraine », malgré quelques divergences",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
-      "summary": "Marine Le Pen, Bruno Retailleau, Gabriel Attal, Edouard Philippe et Raphaël Glucksmann ont débattu d’intelligence artificielle sur BFM-TV, vendredi 4 décembre, à l’occasion du rendez-vous Adopt AI, au Grand Palais, à Paris.",
-      "date": "2026-12-04T18:17:54+00:00",
+      "title": "IA : « Les plus belles heures des mathématiques sont peut-être devant nous, comme le télescope n’a pas tué l’astronome »",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html",
+      "summary": "L’annonce de la probable résolution de l’hypothèse de Riemann par une intelligence artificielle générative marque un seuil, mais Andre Loesekrug-Pietri, le président de la Joint European Disruptive Initiative, estime dans une tribune au « M",
+      "date": "2026-12-05T06:30:10+00:00",
       "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques en série, les systèmes IT sous pression",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
-      "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité ",
-      "date": "2026-12-04T16:31:15+00:00",
-      "source": "Le Monde Informatique",
+      "title": "« Techniquement impossible » à supprimer : plus de 220 000 smartphones Android vendus avec un malware déjà installé",
+      "url": "https://www.01net.com/actualites/techniquement-impossible-a-supprimer-plus-de-220-000-smartphones-android-vendus-avec-un-malware-deja-installe.html",
+      "summary": "Kaspersky alerte sur la hausse spectaculaire des smartphones et tablettes Android livrés avec un malware à la sortie de l'usine. Le plus répandu des maliciels de ce genre s'intitule Keenadu. Ce redoutable virus a infecté plus de 220 000 app",
+      "date": "2026-12-05T07:00:54+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
