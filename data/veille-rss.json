@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:39:04.390963+00:00",
+  "updated_at": "2026-12-06T20:35:13.212482+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,10 +36,10 @@
   ],
   "articles": [
     {
-      "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
-      "url": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
-      "summary": "[TRIBUNE] Les assistants d’IA lisent désormais nos comptes et commencent à payer pour nous. Reste à savoir jusqu’où se fier à leurs réponses, et qui portera la responsabilité de leurs actes, estime Tony Phe, CTPO de Panoply.",
-      "date": "2026-12-05T14:03:00+00:00",
+      "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+      "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+      "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
+      "date": "2026-12-06T13:01:00+00:00",
       "source": "Numerama",
       "topic": "ia"
     },
