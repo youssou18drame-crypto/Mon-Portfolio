@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T20:35:13.212482+00:00",
+  "updated_at": "2026-12-07T08:20:04.121787+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
-      "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-      "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
-      "date": "2026-12-06T13:01:00+00:00",
-      "source": "Numerama",
+      "title": "Google Chrome : face à la menace de l'IA, tout un pan du web risque le blocage dès le 15 mars",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/google-chrome-face-a-la-menace-de-l-ia-tout-un-pan-du-web-risque-le-blocage-des-le-15-mars-n269299.html",
+      "summary": "Vous ouvrez un site familier, et un écran d'alerte surgit à sa place. Ce scénario guette les internautes sur Chrome dès le 15 mars 2027, si les sites qu'ils fréquentent tardent à changer un verrou numérique dont Google ne veut plus.",
+      "date": "2026-12-07T09:00:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Un Japonais génère 600 millions de fausses données personnelles avec l'IA et les place sur un site volontairement vulnérable pour piéger les pirates informatiqu",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/un-japonais-genere-600-millions-de-fausses-donnees-personnelles-avec-l-ia-et-les-place-sur-un-site-volontairement-vulnerable-pour-pieger-les-pirates-informatiques-n269265.html",
-      "summary": "Un étudiant japonais a eu l'idée de générer 600 millions de fausses données personnelles avec l'intelligence artificielle avec un objectif : piéger les pirates qui adorent les dérober pour ensuite se les revendre sur les forums illégaux.",
-      "date": "2026-12-05T18:45:00+01:00",
-      "source": "Les Numériques",
+      "title": "« Pas une menace immédiate » : OpenAI et Anthropic découvrent des failles cachées dans le chiffrement d’Internet",
+      "url": "https://www.01net.com/actualites/pas-une-menace-immediate-openai-et-anthropic-decouvrent-des-failles-cachees-dans-le-chiffrement-dinternet.html",
+      "summary": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes ",
+      "date": "2026-12-07T08:18:55+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
