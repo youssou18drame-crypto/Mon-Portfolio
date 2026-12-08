@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T02:05:09.210574+00:00",
+  "updated_at": "2026-12-08T18:33:42.766769+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-amélioration de la technologie",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
-      "summary": "Le texte du sénateur démocrate Josh Becker prévoit notamment de plafonner la puissance de calcul consacrée aux IA qui conçoivent elles-mêmes leurs successeurs. La démarche se heurte de front à la Maison Blanche qui refuse toute régulation f",
-      "date": "2026-12-08T00:59:07+00:00",
-      "source": "Le Monde IA",
+      "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+      "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas ",
+      "date": "2026-12-08T14:47:50+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
-      "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities ",
-      "date": "2026-12-07T13:18:58+00:00",
-      "source": "Le Monde Informatique",
+      "title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
+      "summary": "L’attaque a rendu inaccessibles les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le 16ᵉ arrondissement et traitant des dizaines de patients chaque jour.",
+      "date": "2026-12-08T16:00:05+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
