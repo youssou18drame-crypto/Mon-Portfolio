@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:20:04.121787+00:00",
+  "updated_at": "2026-12-08T02:05:09.210574+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Google Chrome : face à la menace de l'IA, tout un pan du web risque le blocage dès le 15 mars",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/google-chrome-face-a-la-menace-de-l-ia-tout-un-pan-du-web-risque-le-blocage-des-le-15-mars-n269299.html",
-      "summary": "Vous ouvrez un site familier, et un écran d'alerte surgit à sa place. Ce scénario guette les internautes sur Chrome dès le 15 mars 2027, si les sites qu'ils fréquentent tardent à changer un verrou numérique dont Google ne veut plus.",
-      "date": "2026-12-07T09:00:00+01:00",
-      "source": "Les Numériques",
+      "title": "Intelligence artificielle : des élus californiens proposent des lois pour freiner l’auto-amélioration de la technologie",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/intelligence-artificielle-des-elus-californiens-proposent-des-lois-pour-freiner-l-auto-amelioration-de-la-technologie_6819256_4408996.html",
+      "summary": "Le texte du sénateur démocrate Josh Becker prévoit notamment de plafonner la puissance de calcul consacrée aux IA qui conçoivent elles-mêmes leurs successeurs. La démarche se heurte de front à la Maison Blanche qui refuse toute régulation f",
+      "date": "2026-12-08T00:59:07+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "« Pas une menace immédiate » : OpenAI et Anthropic découvrent des failles cachées dans le chiffrement d’Internet",
-      "url": "https://www.01net.com/actualites/pas-une-menace-immediate-openai-et-anthropic-decouvrent-des-failles-cachees-dans-le-chiffrement-dinternet.html",
-      "summary": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes ",
-      "date": "2026-12-07T08:18:55+00:00",
-      "source": "01net",
+      "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+      "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities ",
+      "date": "2026-12-07T13:18:58+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
