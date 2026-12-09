@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:33:42.766769+00:00",
+  "updated_at": "2026-12-09T11:29:49.739702+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
-      "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas ",
-      "date": "2026-12-08T14:47:50+00:00",
+      "title": "IA au travail : la BCE souligne les limites des gains de productivité",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
+      "summary": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l'intelligence artificielle au travail déclarent accroître leur production, tandis que 47 % constatent une amélioration de sa qualité. Le tem",
+      "date": "2026-12-09T10:50:17+00:00",
       "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "A Paris, la clinique Bizet en partie paralysée après une cyberattaque",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/08/a-paris-la-clinique-bizet-en-partie-paralysee-apres-une-cyberattaque_6819513_4408996.html",
-      "summary": "L’attaque a rendu inaccessibles les logiciels et les serveurs de cet établissement privé du groupe Hexagone Santé, situé dans le 16ᵉ arrondissement et traitant des dizaines de patients chaque jour.",
-      "date": "2026-12-08T16:00:05+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Microsoft corrige plus de 1 300 failles Windows, mais « oublie » une vulnérabilité exploitée par des pirates",
+      "url": "https://www.01net.com/actualites/microsoft-corrige-plus-de-1-300-failles-windows-mais-oublie-une-vulnerabilite-exploitee-par-des-pirates.html",
+      "summary": "Microsoft vient de publier son dernier Patch Tuesday de l’année. La mise à jour corrige plus de 1 300 failles de sécurité dans Windows et les autres logiciels de Microsoft. Par contre, la mise à jour colmate pas une brèche d’Exchange Server",
+      "date": "2026-12-09T09:40:40+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
