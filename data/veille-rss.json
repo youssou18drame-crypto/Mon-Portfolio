@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:09:12.276364+00:00",
+  "updated_at": "2026-12-10T22:51:18.220087+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
-      "summary": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9",
-      "date": "2026-12-10T01:24:17+00:00",
-      "source": "Le Monde IA",
+      "title": "Elon Musk obtient le feu vert pour son gigantesque centre de données IA à 45 milliards d'euros malgré la colère des habitants et près de dix heures de débat",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html",
+      "summary": "Elon Musk a décroché une première autorisation pour son gigantesque centre de données IA Colossus 3 en Arizona, un projet à 50 milliards de dollars, soit environ 46 milliards d'euros. Et ce malgré près de dix heures de débat et la colère de",
+      "date": "2026-12-10T20:30:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
-      "summary": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues.",
-      "date": "2026-12-09T18:56:33+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Cet aspirateur Tineco 3-en-1 passe sous les meubles pour aspirer, laver et se nettoie seul… pour 198€",
+      "url": "https://www.01net.com/bons-plans/cet-aspirateur-tineco-3-en-1-passe-sous-les-meubles-pour-aspirer-laver-et-se-nettoie-seul-pour-198e.html",
+      "summary": "Le Tineco Floor One S7 Stretch Ultra est un aspirateur balai qui est capable de nettoyer la poussière et de laver le sol en un seul passage. Avec son format inclinable, il passe sous les meubles sans encombre puis quand il a terminé, il s'a",
+      "date": "2026-12-10T17:49:27+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
