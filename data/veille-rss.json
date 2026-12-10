@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:29:49.739702+00:00",
+  "updated_at": "2026-12-10T03:09:12.276364+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "IA au travail : la BCE souligne les limites des gains de productivité",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-la-bce-souligne-les-limites-des-gains-de-productivite",
-      "summary": "Selon une étude publiée le 9 décembre par la Banque centrale européenne, 56 % des actifs utilisant l'intelligence artificielle au travail déclarent accroître leur production, tandis que 47 % constatent une amélioration de sa qualité. Le tem",
-      "date": "2026-12-09T10:50:17+00:00",
-      "source": "Le Monde Informatique",
+      "title": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+      "summary": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9",
+      "date": "2026-12-10T01:24:17+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Microsoft corrige plus de 1 300 failles Windows, mais « oublie » une vulnérabilité exploitée par des pirates",
-      "url": "https://www.01net.com/actualites/microsoft-corrige-plus-de-1-300-failles-windows-mais-oublie-une-vulnerabilite-exploitee-par-des-pirates.html",
-      "summary": "Microsoft vient de publier son dernier Patch Tuesday de l’année. La mise à jour corrige plus de 1 300 failles de sécurité dans Windows et les autres logiciels de Microsoft. Par contre, la mise à jour colmate pas une brèche d’Exchange Server",
-      "date": "2026-12-09T09:40:40+00:00",
-      "source": "01net",
+      "title": "Le Royaume-Uni lance un plan national de cybersécurité face à la menace iranienne et à la montée des cyberattaques",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/09/le-royaume-uni-lance-un-plan-national-de-cybersecurite-face-a-la-menace-iranienne-et-a-la-montee-des-cyberattaques_6819837_4408996.html",
+      "summary": "Elaboré avec les services de renseignement, les forces de l’ordre et plus de 500 entreprises, le plan présenté, mercredi, réunit une quarantaine de mesures, pour certaines déjà connues.",
+      "date": "2026-12-09T18:56:33+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
