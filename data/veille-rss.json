@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:51:18.220087+00:00",
+  "updated_at": "2026-12-11T15:12:45.418980+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Elon Musk obtient le feu vert pour son gigantesque centre de données IA à 45 milliards d'euros malgré la colère des habitants et près de dix heures de débat",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/malgre-la-colere-des-habitants-et-pres-de-dix-heures-de-debat-elon-musk-obtient-le-feu-vert-lors-d-un-vote-pour-son-gigantesque-centre-de-donnees-ia-a-45-milliards-d-euros-n269501.html",
-      "summary": "Elon Musk a décroché une première autorisation pour son gigantesque centre de données IA Colossus 3 en Arizona, un projet à 50 milliards de dollars, soit environ 46 milliards d'euros. Et ce malgré près de dix heures de débat et la colère de",
-      "date": "2026-12-10T20:30:00+01:00",
-      "source": "Les Numériques",
+      "title": "Risques de l'IA : Dario Amodei critique les dirigeants de Meta et Nvidia",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/risques-de-l-ia-dario-amodei-critique-les-dirigeants-de-meta-et-nvidia",
+      "summary": "Anthropic revoit son évaluation des risques liés à l'automatisation de la recherche en intelligence artificielle. Alors que ses modèles participent de plus en plus à la conception de leurs successeurs, son CEO, Dario Amodei, reproche à cert",
+      "date": "2026-12-11T14:13:18+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Cet aspirateur Tineco 3-en-1 passe sous les meubles pour aspirer, laver et se nettoie seul… pour 198€",
-      "url": "https://www.01net.com/bons-plans/cet-aspirateur-tineco-3-en-1-passe-sous-les-meubles-pour-aspirer-laver-et-se-nettoie-seul-pour-198e.html",
-      "summary": "Le Tineco Floor One S7 Stretch Ultra est un aspirateur balai qui est capable de nettoyer la poussière et de laver le sol en un seul passage. Avec son format inclinable, il passe sous les meubles sans encombre puis quand il a terminé, il s'a",
-      "date": "2026-12-10T17:49:27+00:00",
-      "source": "01net",
+      "title": "Une vague de piratages est en cours : après la CIA et le FBI, le Pentagone vient de tomber",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-vague-de-piratages-est-en-cours-apres-la-cia-et-le-fbi-le-pentagone-vient-de-tomber-n269513.html",
+      "summary": "Personne ne semble à l'abri. En quelques semaines, des pirates ont visé la CIA, le FBI, la Commission européenne, puis l'unité chargée de défendre l'armée américaine contre eux. Le Pentagone a tout débranché, sans dire jusqu'à quand.",
+      "date": "2026-12-11T10:46:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
