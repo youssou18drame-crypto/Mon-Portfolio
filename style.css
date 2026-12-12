@@ -1314,3 +1314,18 @@ a.whatsapp-float img {
   #synthese .synthese-table td:nth-child(5)::before { content: "Compétences mobilisées"; }
   #synthese .synthese-table td:nth-child(6)::before { content: "Actions"; }
 }
+
+
+/* Compétences : hiérarchie visuelle et contraste sur fond sombre */
+#competences .section-title { margin-bottom: 18px; }
+#competences .skills-intro { max-width: 760px; margin: 0 auto 32px; text-align: center; line-height: 1.65; }
+#competences .tech-item img:is([alt="Express"],[alt="Prisma"],[alt="GitHub"],[alt="WordPress"]) { filter: brightness(0) invert(1); }
+#competences .skills-detail-action { display: flex; justify-content: center; margin: 32px 0 0; }
+#competences .skills-detail-link { display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 13px 22px; border: 1px solid #60a5fa; border-radius: 10px; background: rgba(37,99,235,.12); color: #bfdbfe; font-weight: 600; font-size: .95rem; line-height: 1.5; text-decoration: none; transition: background .2s, color .2s, border-color .2s; text-align: center; }
+#competences .skills-detail-link:hover { background: #2563eb; border-color: #2563eb; color: #fff; }
+#competences .skills-detail-link:focus-visible { outline: 3px solid #93c5fd; outline-offset: 4px; }
+@media (max-width: 600px) {
+  #competences .skills-intro { margin-bottom: 22px; }
+  #competences .skills-detail-action { margin-top: 24px; }
+  #competences .skills-detail-link { width: 100%; max-width: 360px; padding: 12px 15px; }
+}
