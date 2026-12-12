@@ -1,4 +1,4 @@
-const CACHE_NAME = "portfolio-eyd-v27";
+const CACHE_NAME = "portfolio-eyd-v28";
 
 const LOCAL_FILES = [
   "./",
@@ -11,7 +11,7 @@ const LOCAL_FILES = [
   "./favicon.webp",
   "./photo-profil-384.webp",
   "./photo-profil-768.webp",
-  "./style.css?v=27",
+  "./style.css?v=28",
   "./script.js?v=10",
   "./manifest.webmanifest",
   "./photo-profil.jpeg",
