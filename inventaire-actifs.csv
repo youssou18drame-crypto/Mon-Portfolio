@@ -1,0 +1,9 @@
+Identifiant;Ressource;Type;Usage;Gestion;Etat documentaire
+ACT-01;Mon-Portfolio;Depot Git;Portfolio E5;GitHub;Verifie
+ACT-02;API-avis;Depot Git;Backend MDS Avis;GitHub;Verifie
+ACT-03;app-sio-frontend;Depot Git;Frontend MDS Avis;GitHub;Verifie
+ACT-04;youssou-drame;Hebergement;Portfolio;Vercel;Ready observe
+ACT-05;api-avis;Hebergement;API;Vercel;Ready observe
+ACT-06;app-sio-frontend;Hebergement;Interface;Vercel;Ready observe
+ACT-07;mds-avis;Base PostgreSQL;Avis et utilisateurs;Neon;Verifie
+ACT-08;la-taverne;Base PostgreSQL;Personnages et utilisateurs;Neon;Restauration testee
