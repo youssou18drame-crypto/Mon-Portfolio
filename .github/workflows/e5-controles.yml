@@ -1,0 +1,49 @@
+name: Contrôles E5
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '15 8 * * *'
+permissions:
+  contents: read
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vérifier les livrables locaux
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit, unquote
+          import zipfile
+          class Links(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  if tag != 'a': return
+                  href = dict(attrs).get('href', '')
+                  u = urlsplit(href)
+                  if not u.scheme and not u.netloc and u.path:
+                      p = Path(unquote(u.path))
+                      if p.suffix.lower() in ('.html', '.pdf', '.xlsx'):
+                          assert p.is_file(), f'Lien absent : {p}'
+          Links().feed(Path('index.html').read_text())
+          for p in Path('.').glob('*.pdf'):
+              assert p.read_bytes().startswith(b'%PDF-'), str(p)
+          for p in Path('.').glob('*.xlsx'):
+              with zipfile.ZipFile(p) as z:
+                  assert z.testzip() is None
+                  assert 'xl/workbook.xml' in z.namelist()
+          print('Livrables locaux contrôlés')
+          PY
+      - name: Contrôler la disponibilité publique
+        run: |
+          curl --fail --silent --show-error --retry 2 --max-time 30 https://youssou-drame.vercel.app/ -o /dev/null
+          curl --fail --silent --show-error --retry 2 --max-time 30 https://api-avis.vercel.app/avis -o /dev/null
+      - name: Vérifier le refus sans authentification
+        run: |
+          code=$(curl --silent --show-error --max-time 30 -o /dev/null -w '%{http_code}' https://api-avis.vercel.app/admin/session)
+          test "$code" = 401
+          code=$(curl --silent --show-error --max-time 30 -o /dev/null -w '%{http_code}' -H 'Authorization: Bearer invalid-test-token' https://api-avis.vercel.app/admin/session)
+          test "$code" = 401
