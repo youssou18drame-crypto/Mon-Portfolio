@@ -15,7 +15,7 @@ const LOCAL_FILES = [
   "./script.js?v=10",
   "./manifest.webmanifest",
   "./photo-profil.jpeg",
-  "./CV_FINAL_DROITE_ENTIEREMENT_VISIBLE.pdf",
+  "./CV%20DRAME%20El%20Hadji%20Youssou%20%281%29.pdf",
   "./Convention%20stage%20-%20DRAME.pdf",
   "./Capture%20d%E2%80%99%C3%A9cran%20(543).png",
   "./Capture%20d%E2%80%99%C3%A9cran%20(549).png",
