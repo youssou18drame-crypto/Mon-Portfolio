@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:31:15.213999+00:00",
+  "updated_at": "2026-12-13T21:43:16.183464+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "OpenAI dévoile GPT-6.3 Astra : pour la première fois, il comprend nativement le son et la vidéo",
-      "url": "https://www.numerama.com/tech/2399865-openai-devoile-gpt-6-3-astra-pour-la-premiere-fois-il-comprend-nativement-le-son-et-la-video.html",
-      "summary": "Avec GPT-6.3 Astra, OpenAI revendique de nouveau le meilleur modèle du marché. La plupart des démonstrations montrent un modèle capable de générer des vidéos avec des logiciels d'animation dans une qualité inédite. Jusqu'ici, les modèles d'",
-      "date": "2026-12-12T08:49:05+00:00",
+      "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberg",
+      "url": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
+      "summary": "Trois actualités à retenir cette semaine dans le cyberespace, un drone intercepteur guidé par l'IA qui aurait détruit un drone russe à réaction que les opérateurs humains ne peuvent presque plus suivre, le président de Microsoft qui s'inqui",
+      "date": "2026-12-13T17:42:00+00:00",
       "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
-      "summary": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de",
-      "date": "2026-12-12T20:39:54+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Fuite chez Ryanair : les données de 500 000 voyageurs ont été volées après une cyberattaque",
+      "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html",
+      "summary": "Ryanair a été la victime collatérale d’une cyberattaque. La compagnie aérienne révèle qu’un piratage chez APEXX, son prestataire de paiement, a exposé les données d’environ 500 000 voyageurs. Des noms, des coordonnées et des références de r",
+      "date": "2026-12-13T14:08:46+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
