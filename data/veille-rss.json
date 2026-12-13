@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:39:07.559484+00:00",
+  "updated_at": "2026-12-13T04:31:15.213999+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -44,11 +44,11 @@
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
-      "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
-      "summary": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
-      "date": "2026-12-12T03:16:38+00:00",
-      "source": "Le Monde IA",
+      "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+      "summary": "Jeudi, la Commission nationale de l’informatique et des libertés avait mis en demeure la direction générale des finances publiques pour « de nombreux manquements », après deux intrusions cet été qui ont conduit au vol des données de près de",
+      "date": "2026-12-12T20:39:54+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
