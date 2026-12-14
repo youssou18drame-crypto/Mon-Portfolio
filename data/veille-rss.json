@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:43:16.183464+00:00",
+  "updated_at": "2026-12-14T14:13:38.507630+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "L’Ukraine abat un Geran-5 de front grâce à l’IA, Microsoft alerte sur le « neuralese », NemesIIS expose les serveurs Windows : on vous raconte la semaine Cyberg",
-      "url": "https://www.numerama.com/cyberguerre/2399589-lukraine-abat-un-geran-5-de-front-grace-a-lia-microsoft-alerte-sur-le-neuralese-nemesiis-expose-les-serveurs-windows-on-vous-raconte-la-semaine-cyberguerre.html",
-      "summary": "Trois actualités à retenir cette semaine dans le cyberespace, un drone intercepteur guidé par l'IA qui aurait détruit un drone russe à réaction que les opérateurs humains ne peuvent presque plus suivre, le président de Microsoft qui s'inqui",
-      "date": "2026-12-13T17:42:00+00:00",
+      "title": "Les clés sous le paillasson : il lâche son IA sur des centaines de firmwares d’écrans (Samsung, LG, ASUS…) et trouve de quoi intercepter Netflix via son câble H",
+      "url": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html",
+      "summary": "Avec l'aide d'un agent d'IA, un chercheur a retrouvé dans les fichiers de mise à jour publics de 303 modèles d'écrans les clés secrètes de HDCP, la technologie qui empêche de copier les films et séries lorsqu'ils passent dans le câble HDMI.",
+      "date": "2026-12-14T12:05:00+00:00",
       "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "Fuite chez Ryanair : les données de 500 000 voyageurs ont été volées après une cyberattaque",
-      "url": "https://www.01net.com/actualites/fuite-chez-ryanair-les-donnees-de-500-000-voyageurs-ont-ete-volees-apres-une-cyberattaque.html",
-      "summary": "Ryanair a été la victime collatérale d’une cyberattaque. La compagnie aérienne révèle qu’un piratage chez APEXX, son prestataire de paiement, a exposé les données d’environ 500 000 voyageurs. Des noms, des coordonnées et des références de r",
-      "date": "2026-12-13T14:08:46+00:00",
-      "source": "01net",
+      "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+      "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+      "date": "2026-12-14T14:04:29+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
