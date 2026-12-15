@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:13:38.507630+00:00",
+  "updated_at": "2026-12-15T13:58:52.561426+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Les clés sous le paillasson : il lâche son IA sur des centaines de firmwares d’écrans (Samsung, LG, ASUS…) et trouve de quoi intercepter Netflix via son câble H",
-      "url": "https://www.numerama.com/cyberguerre/2400863-les-cles-sous-le-paillasson-il-lache-son-ia-sur-des-centaines-de-firmwares-decrans-samsung-lg-asus-et-trouve-de-quoi-intercepter-netflix-via-son-cable-hdmi.html",
-      "summary": "Avec l'aide d'un agent d'IA, un chercheur a retrouvé dans les fichiers de mise à jour publics de 303 modèles d'écrans les clés secrètes de HDCP, la technologie qui empêche de copier les films et séries lorsqu'ils passent dans le câble HDMI.",
-      "date": "2026-12-14T12:05:00+00:00",
-      "source": "Numerama",
+      "title": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
+      "summary": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients.",
+      "date": "2026-12-15T13:01:40+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-      "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
-      "date": "2026-12-14T14:04:29+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Streaming illégal : ces 31 adresses pirates vont bientôt être bloquées chez votre opérateur",
+      "url": "https://www.01net.com/actualites/streaming-illegal-ces-31-adresses-pirates-vont-bientot-etre-bloquees-chez-votre-operateur.html",
+      "summary": "Le tribunal judiciaire de Paris ordonne aux principaux fournisseurs d'accès à Internet de bloquer quatre sites de streaming et de téléchargement illégal, dont French-Streaming et le tracker Tr4ker. Derrière ces quatre noms se cachent 31 adr",
+      "date": "2026-12-15T12:04:06+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
