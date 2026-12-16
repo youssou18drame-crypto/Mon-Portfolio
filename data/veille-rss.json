@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:58:52.561426+00:00",
+  "updated_at": "2026-12-16T08:37:33.850645+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Cloudflare veut rapprocher ses infrastructures des entreprises pour faire tourner les agents IA",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/cloudflare-veut-rapprocher-ses-infrastructures-des-entreprises-pour-faire-tourner-les-agents-ia",
-      "summary": "L'entreprise lance Cloudflare Everywhere, une offre qui permet d'exécuter certains composants de sa plateforme dans les infrastructures privées et les datacenters de ses clients.",
-      "date": "2026-12-15T13:01:40+00:00",
-      "source": "Le Monde Informatique",
+      "title": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué quatre documents passés à la broyeuse... en 20 minutes",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
+      "summary": "Votre broyeuse de bureau protège peut-être moins bien vos papiers que vous ne le pensez. Un jeune développeur a passé une fausse carte de sécurité sociale, une facture, un formulaire fiscal et la photo de son chien à la broyeuse, puis a con",
+      "date": "2026-12-16T09:00:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Streaming illégal : ces 31 adresses pirates vont bientôt être bloquées chez votre opérateur",
-      "url": "https://www.01net.com/actualites/streaming-illegal-ces-31-adresses-pirates-vont-bientot-etre-bloquees-chez-votre-operateur.html",
-      "summary": "Le tribunal judiciaire de Paris ordonne aux principaux fournisseurs d'accès à Internet de bloquer quatre sites de streaming et de téléchargement illégal, dont French-Streaming et le tracker Tr4ker. Derrière ces quatre noms se cachent 31 adr",
-      "date": "2026-12-15T12:04:06+00:00",
-      "source": "01net",
+      "title": "Argent liquide et « trousse d’urgence » : le Canada recommande à ses citoyens de se préparer en cas de cyberattaques et coupures de communications",
+      "url": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
+      "summary": "En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques.",
+      "date": "2026-12-16T04:10:17+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
