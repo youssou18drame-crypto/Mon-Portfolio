@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:37:33.850645+00:00",
+  "updated_at": "2026-12-16T21:06:50.215475+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "GPT-6.3 Astra : l'IA d'OpenAI a reconstitué quatre documents passés à la broyeuse... en 20 minutes",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/gpt-6-3-astra-l-ia-d-openai-a-reconstitue-quatre-documents-passes-a-la-broyeuse-en-20-minutes-n269697.html",
-      "summary": "Votre broyeuse de bureau protège peut-être moins bien vos papiers que vous ne le pensez. Un jeune développeur a passé une fausse carte de sécurité sociale, une facture, un formulaire fiscal et la photo de son chien à la broyeuse, puis a con",
-      "date": "2026-12-16T09:00:00+01:00",
-      "source": "Les Numériques",
+      "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
+      "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
+      "summary": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagno",
+      "date": "2026-12-16T17:02:47+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Argent liquide et « trousse d’urgence » : le Canada recommande à ses citoyens de se préparer en cas de cyberattaques et coupures de communications",
-      "url": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
-      "summary": "En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques.",
-      "date": "2026-12-16T04:10:17+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+      "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026.",
+      "date": "2026-12-16T15:18:47+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
