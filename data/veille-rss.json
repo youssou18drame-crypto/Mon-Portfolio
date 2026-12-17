@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:56:22.428661+00:00",
+  "updated_at": "2026-12-17T13:11:16.403300+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "L’Assurance Maladie va lancer une IA médicale gratuite pour répondre à toutes vos questions de santé",
-      "url": "https://www.01net.com/actualites/lassurance-maladie-va-lancer-une-ia-medicale-gratuite-pour-repondre-a-toutes-vos-questions-de-sante.html",
-      "summary": "L’État français et l’Assurance Maladie préparent un assistant IA gratuit et souverain dédié à la santé, dont le déploiement débutera au printemps 2027. Il permettra de répondre à des questions d’ordre médical, sans toutefois poser de diagno",
-      "date": "2026-12-16T17:02:47+00:00",
-      "source": "01net",
+      "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+      "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement ",
+      "date": "2026-12-17T12:08:37+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
-      "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre 2026.",
-      "date": "2026-12-16T15:18:47+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Un juge reconnaît que ces listes de sites pirates contiennent des erreurs, mais oblige quand même Proton VPN à les bloquer",
+      "url": "https://www.01net.com/actualites/un-juge-reconnait-que-ces-listes-de-sites-pirates-contiennent-des-erreurs-mais-oblige-quand-meme-proton-vpn-a-les-bloquer.html",
+      "summary": "Un juge espagnol ordonne à Proton VPN d’appliquer sans délai les blocages exigés par LaLiga, tout en admettant que les listes de sites pirates peuvent contenir des erreurs. Le fournisseur suisse fait appel. En France, un dispositif de bloca",
+      "date": "2026-12-17T13:04:59+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
