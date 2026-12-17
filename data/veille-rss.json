@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:11:16.403300+00:00",
+  "updated_at": "2026-12-17T22:08:22.477209+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-      "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement ",
-      "date": "2026-12-17T12:08:37+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html",
+      "summary": "En février, une fusillade en Colombie-Britannique a fait huit morts et vingt-sept blessés. Dix mois après, des familles de victimes accusent l’entreprise de ne pas avoir alerté la police, malgré les conversations inquiétantes de l’assaillan",
+      "date": "2026-12-17T15:58:36+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Un juge reconnaît que ces listes de sites pirates contiennent des erreurs, mais oblige quand même Proton VPN à les bloquer",
-      "url": "https://www.01net.com/actualites/un-juge-reconnait-que-ces-listes-de-sites-pirates-contiennent-des-erreurs-mais-oblige-quand-meme-proton-vpn-a-les-bloquer.html",
-      "summary": "Un juge espagnol ordonne à Proton VPN d’appliquer sans délai les blocages exigés par LaLiga, tout en admettant que les listes de sites pirates peuvent contenir des erreurs. Le fournisseur suisse fait appel. En France, un dispositif de bloca",
-      "date": "2026-12-17T13:04:59+00:00",
-      "source": "01net",
+      "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+      "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environneme",
+      "date": "2026-12-17T16:53:48+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
