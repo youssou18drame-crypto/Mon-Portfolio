@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:28:02.352109+00:00",
+  "updated_at": "2026-12-18T12:51:37.445476+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "Scandale Nvidia : face aux questions pressantes des sénateurs américains, les contre-feux du secrétaire au commerce, Howard Lutnick",
-      "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
-      "summary": "Ce proche de Trump est sur la sellette depuis que son administration a tardé à placer sur la liste rouge des entreprises étrangères la société Megaspeed, soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Ch",
-      "date": "2026-12-18T05:00:17+00:00",
-      "source": "Le Monde IA",
+      "title": "Recherche Google et Bing : cette extension open source vous débarrasse des résumés IA",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/recherche-google-et-bing-cette-extension-open-source-vous-debarrasse-des-resumes-ia-n269786.html",
+      "summary": "Avec l'extension Just the Links, il est désormais possible de faire disparaître sur de très nombreuses plateformes les résumés IA de Google et Bing.",
+      "date": "2026-12-18T12:19:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
-      "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les environneme",
-      "date": "2026-12-17T16:53:48+00:00",
+      "title": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
+      "summary": "Broadcom a divulgué 13 vulnérabilités dans ses solutions de virtualisation, dont trois permettent d'exécuter du code sur le système hôte depuis une machine virtuelle. Si les correctifs déployés en novembre protègent déjà les hyperviseurs ES",
+      "date": "2026-12-18T10:07:59+00:00",
       "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
