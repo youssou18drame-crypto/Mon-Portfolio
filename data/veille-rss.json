@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:51:37.445476+00:00",
+  "updated_at": "2026-12-18T22:01:45.302019+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Recherche Google et Bing : cette extension open source vous débarrasse des résumés IA",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/recherche-google-et-bing-cette-extension-open-source-vous-debarrasse-des-resumes-ia-n269786.html",
-      "summary": "Avec l'extension Just the Links, il est désormais possible de faire disparaître sur de très nombreuses plateformes les résumés IA de Google et Bing.",
-      "date": "2026-12-18T12:19:00+01:00",
+      "title": "Une entreprise alimente directement un ordinateur Nvidia avec un réacteur nucléaire pour faire fonctionner une intelligence artificielle sans connexion au résea",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-entreprise-alimente-directement-un-ordinateur-nvidia-avec-un-reacteur-nucleaire-pour-faire-fonctionner-une-intelligence-artificielle-sans-connexion-au-reseau-electrique-n269783.html",
+      "summary": "Valar Atomics alimente un ordinateur de bureau Nvidia avec l'électricité produite par son réacteur nucléaire Ward 250 dans l'Utah, aux États-Unis, pour faire tourner un modèle d'intelligence artificielle en local sur la machine. Mieux encor",
+      "date": "2026-12-18T20:30:00+01:00",
       "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "VMware : trois failles critiques permettent de s'échapper d'une machine virtuelle",
-      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/vmware-trois-failles-critiques-permettent-de-s-echapper-d-une-machine-virtuelle",
-      "summary": "Broadcom a divulgué 13 vulnérabilités dans ses solutions de virtualisation, dont trois permettent d'exécuter du code sur le système hôte depuis une machine virtuelle. Si les correctifs déployés en novembre protègent déjà les hyperviseurs ES",
-      "date": "2026-12-18T10:07:59+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Piratage des frigos : l’ANSSI alerte sur des installations encore vulnérables en France",
+      "url": "https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html",
+      "summary": "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés co",
+      "date": "2026-12-18T13:01:20+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
