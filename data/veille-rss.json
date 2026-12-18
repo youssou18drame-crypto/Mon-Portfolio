@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:08:22.477209+00:00",
+  "updated_at": "2026-12-18T05:28:02.352109+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,10 +36,10 @@
   ],
   "articles": [
     {
-      "title": "Tuerie de Tumbler Ridge, au Canada : OpenAI mène une bataille judiciaire pour faire rejeter les poursuites engagées contre la firme aux Etats-Unis",
-      "url": "https://www.lemonde.fr/international/article/2026/12/17/tuerie-de-tumbler-ridge-au-canada-openai-mene-une-bataille-judiciaire-pour-faire-rejeter-les-poursuites-engagees-contre-la-firme-aux-etats-unis_6822571_3210.html",
-      "summary": "En février, une fusillade en Colombie-Britannique a fait huit morts et vingt-sept blessés. Dix mois après, des familles de victimes accusent l’entreprise de ne pas avoir alerté la police, malgré les conversations inquiétantes de l’assaillan",
-      "date": "2026-12-17T15:58:36+00:00",
+      "title": "Scandale Nvidia : face aux questions pressantes des sénateurs américains, les contre-feux du secrétaire au commerce, Howard Lutnick",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+      "summary": "Ce proche de Trump est sur la sellette depuis que son administration a tardé à placer sur la liste rouge des entreprises étrangères la société Megaspeed, soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Ch",
+      "date": "2026-12-18T05:00:17+00:00",
       "source": "Le Monde IA",
       "topic": "ia"
     },
