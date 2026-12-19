@@ -105,13 +105,13 @@
     >
 
     <link rel="manifest" href="manifest.webmanifest">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#111c24">
 
-    <link rel="stylesheet" href="style.css?v=28">
+    <link rel="stylesheet" href="style.css?v=29">
 
 </head>
 
-<body>
+<body class="portfolio-home">
 
 
     <!-- ========================================= -->
@@ -130,65 +130,25 @@
                     class="mini-logo"
                 >
 
-                <span class="logo-text">EYD</span>
+                <span class="logo-text">Youssou <span>Dramé</span></span>
 
             </div>
 
 
-            <nav id="main-nav">
-
+            <nav id="main-nav" aria-label="Navigation principale">
                 <ul>
-
-                    <li>
-                        <a href="#accueil" class="active">
-                            Accueil
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#bts-sio">
-                            BTS SIO
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#competences">
-                            Compétences & Blocs
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#experiences">
-                            Expériences
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#parcours">
-                            CV & Parcours
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#veille">
-                            Veille technologique
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#synthese">
-                            Tableau de Synthèse
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="#contact">
-                            Contact
-                        </a>
-                    </li>
-
+                    <li><a href="#accueil" class="active">Accueil</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#bts-sio">BTS SIO</a></li>
+                    <li><a href="#competences">Compétences</a></li>
+                    <li><a href="#experiences">Expériences</a></li>
+                    <li><a href="#parcours">CV & parcours</a></li>
+                    <li><a href="#veille">Veille</a></li>
+                    <li class="exam-nav"><a href="#synthese" title="E5 — Tableau de synthèse">E5</a></li>
+                    <li class="exam-nav"><a href="#e6" title="E6 — Conception et développement d’applications">E6</a></li>
+                    <li class="exam-nav"><a href="#e7" title="E7 — Cybersécurité des services informatiques">E7</a></li>
+                    <li><a href="#contact">Contact</a></li>
                 </ul>
-
             </nav>
 
         </div>
@@ -226,56 +186,17 @@
 
 
                 <div class="hero-content">
-
-                    <h1>
-                        Bonjour, je suis
-                        <span class="highlight">
-                            El Hadji Youssou Drame
-                        </span>
-                    </h1>
-
-                    <p class="role">
-                        Étudiant en BTS SIO option SLAM
-                    </p>
-
-                    <p class="school-info">
-                        École : MyDigitalSchool |
-                        Session d'examen : 2027
-                    </p>
-
-
-                    <p class="hero-description">
-
-                        Étudiant en deuxième année de BTS SIO option SLAM à MyDigitalSchool,
-                        je me spécialise dans le développement web front-end et back-end.
-                        À travers mes projets scolaires, notamment MDS Avis, et mon expérience professionnelle chez Groupe Oueso,
-                        je développe mes compétences en conception, développement et maintenance de solutions informatiques.
-
-                    </p>
-
-
+                    <p class="hero-eyebrow">BTS SIO SLAM · Paris · Promotion 2027</p>
+                    <h1>El Hadji Youssou <span class="highlight">Dramé.</span></h1>
+                    <p class="role">Futur développeur web</p>
+                    <p class="hero-description">J’ai commencé mes études au Sénégal avant de poursuivre mon parcours à Paris. Aujourd’hui, je suis en deuxième année de BTS SIO à MyDigitalSchool. Je travaille sur des applications web, de l’interface jusqu’à la base de données.</p>
                     <div class="hero-btns">
-
-                        <a
-                            href="#parcours"
-                            class="btn btn-primary"
-                        >
-                            Découvrir mon parcours
-                        </a>
-
-                        <a
-                            href="#contact"
-                            class="btn btn-secondary"
-                        >
-                            Me contacter
-                        </a>
-
+                        <a href="#projet-mds-avis" class="btn btn-primary">Découvrir MDS Avis</a>
+                        <a href="#parcours" class="btn btn-secondary">Mon CV et mon parcours</a>
                     </div>
-
+                    <p class="hero-route"><span>Dakar</span><span class="route-line" aria-hidden="true"></span><span>Paris</span></p>
                 </div>
-
             </div>
-
         </section>
 
 
@@ -283,86 +204,24 @@
         <!-- À PROPOS -->
         <!-- ========================================= -->
 
-        <section id="apropos" class="page-content">
-
+        <section id="apropos" class="page-content personal-about">
             <div class="container">
-
-                <h2 class="section-title">
-                    À Propos de Moi
-                </h2>
-
-
-                <div
-                    class="about-grid"
-                    style="
-                        display: grid;
-                        grid-template-columns:
-                        repeat(auto-fit, minmax(250px, 1fr));
-                        gap: 25px;
-                    "
-                >
-
-                    <div class="skill-card">
-
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle"><circle cx="12" cy="8" r="3.5"/><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg>
-                        </div>
-
-                        <h3>
-                            Identité
-                        </h3>
-
-                        <p>
-                            Étudiant rigoureux,
-                            doté d'un solide bagage
-                            scientifique et universitaire.
-                        </p>
-
-                    </div>
-
-
-                    <div class="skill-card">
-
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle"><path d="m2 9 10-5 10 5-10 5-10-5Z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v7"/></svg>
-                        </div>
-
-                        <h3>
-                            Formation
-                        </h3>
-
-                        <p>
-                            Actuellement en BTS SIO SLAM
-                            à MyDigitalSchool,
-                            spécialisé dans le développement
-                            d'applications.
-                        </p>
-
-                    </div>
-
-
-                    <div class="skill-card">
-
-                        <div class="skill-icon">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:middle"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M2 21h20M9 8l-3 3 3 3m6-6 3 3-3 3"/></svg>
-                        </div>
-
-                        <h3>
-                            Vision
-                        </h3>
-
-                        <p>
-                            Passionné par les architectures
-                            logicielles et l'optimisation
-                            du code.
-                        </p>
-
-                    </div>
-
+                <h2 class="section-title">Mon parcours, en quelques mots</h2>
+                <div class="personal-grid">
+                    <article class="personal-story">
+                        <h3>De Dakar à Paris</h3>
+                        <p>Après mon baccalauréat au Sénégal, j’ai étudié les mathématiques, la physique et l’informatique à l’Université Cheikh Anta Diop. J’ai ensuite rejoint MyDigitalSchool à Paris pour me former au développement d’applications.</p>
+                        <p>Mon stage chez Groupe Oueso m’a permis de travailler sur des sites existants, notamment avec WordPress et PrestaShop. En BTS, je découvre aussi comment construire une application complète avec une API et une base de données.</p>
+                        <a href="#parcours" class="personal-link">Voir mon parcours de formation</a>
+                    </article>
+                    <article class="personal-lesson">
+                        <h3>Ce que MDS Avis m’a appris</h3>
+                        <p>Lors du déploiement de mon application, j’ai rencontré des problèmes de connexion à PostgreSQL. Après plusieurs essais, j’ai migré la base vers Neon, puis vérifié que les avis pouvaient être consultés et gérés en ligne.</p>
+                        <p>Ce projet m’a appris à tester le fonctionnement réel d’une application, pas seulement son interface.</p>
+                        <a href="#projet-mds-avis" class="personal-link">Voir le projet et les tests</a>
+                    </article>
                 </div>
-
             </div>
-
         </section>
 
 
@@ -415,7 +274,7 @@
                 <div class="bts-motivation">
                     <span class="bts-label">Mon orientation</span>
                     <h3>Pourquoi j’ai choisi SLAM</h3>
-                    <p>J’aime concevoir des interfaces, comprendre le fonctionnement d’une application et résoudre des problèmes concrets. Je souhaite évoluer vers le métier de développeur web.</p>
+                    <p>En SLAM, je peux travailler à la fois sur les pages visibles par les utilisateurs et sur les API qui les alimentent. C’est ce que je pratique avec MDS Avis et mes exercices de programmation. Mon objectif est de devenir développeur web.</p>
                 </div>
 
                 <div class="bts-options">
@@ -511,28 +370,26 @@
                             <h3>Stage chez Groupe OUESO</h3>
                             <p class="location">Stage en développement web</p>
 
-                            <h4 style="margin-top:25px;">📌 Présentation</h4>
+                            <h4 style="margin-top:25px;">Présentation</h4>
                             <p>
                                 Stage réalisé chez Groupe OUESO dans le cadre de mon BTS SIO SLAM.
                                 J'ai participé à la gestion, la mise à jour et l'amélioration
                                 de plusieurs sites web.
                             </p>
 
-                            <h4 style="margin-top:25px;">🛠️ Missions</h4>
+                            <h4 style="margin-top:25px;">Missions</h4>
                             <p>
-                                Mise à jour de sites, amélioration du SEO et de l'UX/UI,
-                                intégration avec PrestaShop, WordPress et Shopify,
-                                ainsi que mise en ligne de sites e-commerce et vitrines.
+                                Gestion et mise à jour de sites web, travail sur des sites vitrines et découverte des outils de gestion de contenu WordPress et PrestaShop.
                             </p>
 
-                            <h4 style="margin-top:25px;">Travail en équipe et contribution personnelle</h4><p>Durant mon stage chez Groupe OUESO, j'ai travaillé en équipe sur la gestion et l'amélioration de sites web. Mes missions comprenaient la mise à jour des sites, le SEO, l'UX/UI et l'intégration avec des CMS. La répartition précise des tâches entre les membres de l'équipe reste à expliciter lors de la présentation.</p><h4 style="margin-top:25px;">🎓 Compétences</h4>
+                            <h4 style="margin-top:25px;">Travail en équipe et contribution personnelle</h4><p>Chez Groupe Oueso, j’ai travaillé en équipe sur des sites web. J’ai participé à leur mise à jour et à l’utilisation de CMS, notamment WordPress et PrestaShop.</p><h4 style="margin-top:25px;">Compétences</h4>
                             <p>
                                 Développer la présence en ligne d'une organisation, travailler
                                 en mode projet, mettre à disposition un service informatique
                                 et assurer la maintenance corrective ou évolutive d'un site web.
                             </p>
 
-                            <h4 style="margin-top:25px;">📎 Preuves</h4>
+                            <h4 style="margin-top:25px;">Preuves</h4>
                             <p>
                                 La convention de stage signée constitue une première preuve de cette
                                 expérience professionnelle chez Groupe OUESO.
@@ -541,7 +398,7 @@
                                download
                                class="btn btn-primary"
                                style="display:inline-block;margin-top:10px;">
-                                📄 Télécharger ma convention de stage
+                                Télécharger ma convention de stage
                             </a>
                         </div>
                     </div>
@@ -568,20 +425,18 @@
                             <h3>Application Web MDS Avis</h3>
                             <p class="location">MyDigitalSchool — Projet scolaire</p>
 
-                            <h4 style="margin-top:25px;">📌 Présentation</h4>
+                            <h4 style="margin-top:25px;">Présentation</h4>
                             <p>
-                                MDS Avis est une application web réalisée en première année de BTS SIO SLAM.
-                                Elle permet de créer un compte, se connecter et consulter, ajouter,
-                                modifier ou supprimer des avis.
+                                J’ai réalisé MDS Avis en première année de BTS pour apprendre à relier une interface à une API. Les visiteurs peuvent consulter les avis et les utilisateurs autorisés peuvent les gérer.
                             </p>
 
-                            <h4 style="margin-top:25px;">💻 Technologies</h4>
+                            <h4 style="margin-top:25px;">Technologies</h4>
                             <p>
                                 Next.js, React, JavaScript, Node.js, Express, Prisma, PostgreSQL,
                                 API REST, JWT, Argon2, Git/GitHub et Vercel.
                             </p>
 
-                            <h4 style="margin-top:25px;">🎓 Compétences</h4>
+                            <h4 style="margin-top:25px;">Compétences</h4>
                             <p>
                                 Développement front-end et back-end, création et utilisation d'une API REST,
                                 gestion d'une base de données, authentification, tests, maintenance
@@ -595,7 +450,7 @@
                             <h4 style="margin-top:25px;">Compte rendu des tests documentés</h4>
                             <p>Recette du 12 décembre 2026 : huit scénarios fonctionnels déclarés réussis, dont consultation publique, connexion administrateur, ajout, modification, suppression et déconnexion. Les contrôles automatisés de session sans JWT ou avec JWT invalide ont confirmé HTTP 401. Le test HTTP 403 reste à compléter.</p>
                             <p><a href="preuve-service.html" class="btn btn-primary">Documentation technique et plan de tests</a></p>
-<h4 style="margin-top:25px;">📎 Preuves</h4>
+<h4 style="margin-top:25px;">Preuves</h4>
                             <p>
                                 Tests réalisés sur la version déployée : inscription, modification
                                 et suppression ciblée d'un avis. Cliquez sur une capture pour l'agrandir.
@@ -656,7 +511,7 @@
                                    target="_blank"
                                    rel="noopener noreferrer"
                                    class="btn btn-primary">
-                                    🚀 Voir le projet
+                                    Voir le projet
                                 </a>
                                 <a href="#synthese" class="btn btn-secondary">
                                     ↑ Retour au tableau
@@ -699,7 +554,7 @@
                         download="CV_El_Hadji_Youssou_Drame.pdf"
                         class="btn btn-primary"
                     >
-                        📄 Télécharger mon CV (PDF)
+                        Télécharger mon CV (PDF)
                     </a>
 
                 </div>
@@ -986,12 +841,12 @@
                     <p>Je suis deux domaines importants pour le développement d'applications : l'intelligence artificielle et la cybersécurité.</p>
                 </div>
                 <div class="veille-method">
-                    <h3>🔎 Ma méthode de veille</h3>
+                    <h3>Ma méthode de veille</h3>
                     <p>Je consulte des flux RSS/Atom d'éditeurs francophones indépendants. Un article réel est sélectionné pour chaque sujet, avec sa date, son média et un lien vers l'original.</p>
                     <p class="veille-sources">Actualisation automatique toutes les 6 heures. Les articles ne sont pas rédigés ou inventés par une IA.</p>
                 </div>
                 <div class="veille-method"><h3>Exploitation de la veille</h3><p>Les usages de l’IA sont à étudier sous l’angle de la productivité, de la fiabilité du code et de la confidentialité. En cybersécurité, je m’intéresse aux vulnérabilités, aux mises à jour et à la protection des données. Les flux du 12 décembre 2026 présentent notamment des évolutions de l’IA multimodale (Numerama) et un audit des risques informatiques liés à l’IA (Le Monde). À partir des résumés RSS, deux pistes de travail se dégagent : évaluer les outils d’assistance au développement sans leur confier de secrets, et contrôler régulièrement les dépendances, les accès et les données personnelles. Cette analyse documentaire assistée reste à approfondir par la lecture des articles complets.</p></div><div class="veille-method"><h3>Mon environnement d’apprentissage</h3><p>Mes projets mobilisent GitHub pour le versionnement et le suivi des incidents, Vercel pour le déploiement, Neon pour PostgreSQL et les flux RSS pour la veille. La documentation technique et les retours pédagogiques permettent d’identifier les notions à approfondir et de vérifier les corrections.</p><h3>Projet professionnel</h3><p>Objectif : évoluer dans le développement web front-end et back-end, consolider les compétences en conception d’API, bases de données, tests et sécurité, et poursuivre la recherche d’une alternance en informatique.</p><p>Étapes envisagées : terminer le BTS SIO SLAM, approfondir les tests automatisés et la sécurité des API à travers des exercices pratiques, enrichir les réalisations GitHub et poursuivre les candidatures en développement web. Ressources de formation : <a href="https://developer.mozilla.org/fr/">MDN</a>, <a href="https://nextjs.org/docs">documentation Next.js</a> et <a href="https://owasp.org/www-project-top-ten/">OWASP Top 10</a>. Ces ressources constituent des pistes d’apprentissage, sans certification revendiquée.</p><p><a href="https://github.com/youssou18drame-crypto/Mon-Portfolio/commits/main/">Historique des réalisations et actualisations RSS</a></p></div>
-<h3 class="veille-subtitle">📰 Mes deux sujets et leurs articles RSS</h3>
+<h3 class="veille-subtitle">Mes deux sujets et leurs articles RSS</h3>
                 <p id="veille-rss-status" class="veille-sources" role="status">Chargement des flux RSS…</p>
                 <div id="veille-rss-grid" class="veille-grid" aria-live="polite"></div>
                 <noscript><p>Activez JavaScript pour afficher les articles RSS.</p></noscript>
@@ -1003,7 +858,7 @@
             <div class="container">
 
                 <h2 class="section-title">
-                    Tableau de <span class="highlight">Synthèse</span>
+                    E5 — Tableau de <span class="highlight">synthèse</span>
                 </h2>
 
                 <p class="text-center" style="color: var(--text-light); margin-bottom: 20px;">
@@ -1101,7 +956,56 @@
             </div>
         </section>
 
-<section
+<section id="e6" class="page-content exam-section">
+            <div class="container">
+                <h2 class="section-title"><span class="exam-code">E6</span> Conception et développement d’applications</h2>
+                <p class="exam-intro">Les réalisations ci-dessous illustrent mon travail sur la conception, le développement, la gestion des données et la maintenance d’applications. La sélection définitive pour l’épreuve reste à confirmer avec mon enseignant.</p>
+                <div class="exam-projects">
+                    <article class="exam-card">
+                        <div class="exam-meta">Projet scolaire · Première année</div>
+                        <h3>MDS Avis</h3>
+                        <p>Une application d’avis étudiants avec une interface Next.js, une API Express et une base PostgreSQL. J’ai travaillé sur la gestion des avis, l’authentification et le déploiement.</p>
+                        <ul><li>Interface et API REST</li><li>Modélisation et accès aux données avec Prisma</li><li>Tests fonctionnels et corrections</li></ul>
+                        <div class="exam-actions"><a href="#projet-mds-avis" class="btn btn-primary">Voir le projet</a><a href="preuve-service.html" class="personal-link">Documentation et tests</a></div>
+                    </article>
+                    <article class="exam-card">
+                        <div class="exam-meta">Travaux pratiques · Formation</div>
+                        <h3>La Taverne — Tableau de bord du MJ</h3>
+                        <p>Application de gestion des personnages non joueurs. Le travail porte sur les routes de l’API, les opérations de création, de lecture, de modification et de suppression, ainsi que l’accès aux données.</p>
+                        <ul><li>Next.js et Express</li><li>API REST et PostgreSQL</li><li>Authentification par JWT</li></ul>
+                        <div class="exam-actions"><a href="preuve-neon.html" class="personal-link">Voir le compte rendu de base de données</a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="e7" class="page-content exam-section">
+            <div class="container">
+                <h2 class="section-title"><span class="exam-code">E7</span> Cybersécurité des services informatiques</h2>
+                <p class="exam-intro">Je prépare cette épreuve écrite à partir de mes cours et de situations rencontrées dans mes projets. Je distingue les protections mises en place des vérifications qui restent à faire.</p>
+                <div class="exam-projects">
+                    <article class="exam-card">
+                        <div class="exam-meta">MDS Avis</div>
+                        <h3>Authentification et contrôle d’accès</h3>
+                        <p>JWT pour les sessions, Argon2 pour le hachage des mots de passe et contrôle des accès aux actions d’écriture. Les tests documentés sans jeton ou avec un jeton invalide renvoient HTTP 401. Le scénario HTTP 403 reste à compléter.</p>
+                        <a href="preuve-service.html" class="personal-link">Consulter les preuves techniques</a>
+                    </article>
+                    <article class="exam-card">
+                        <div class="exam-meta">La Taverne · PostgreSQL</div>
+                        <h3>Disponibilité et sauvegarde des données</h3>
+                        <p>Inventaire des ressources, vérification des habilitations du propriétaire et exercice de sauvegarde et de restauration de la base.</p>
+                        <a href="preuve-neon.html" class="personal-link">Consulter le compte rendu</a>
+                    </article>
+                    <article class="exam-card">
+                        <div class="exam-meta">Veille et portfolio</div>
+                        <h3>Protection des données et risques numériques</h3>
+                        <p>Je suis les actualités de cybersécurité via RSS. Le portfolio contient également une page de confidentialité qui explique le traitement des informations du formulaire de contact.</p>
+                        <div class="exam-actions"><a href="#veille" class="personal-link">Ma veille</a><a href="confidentialite.html" class="personal-link">Confidentialité</a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section
             id="contact"
             class="page-content"
             style="background-color: #f8fafc;"
@@ -1194,9 +1098,7 @@
                                 "
                             >
 
-                                <span style="font-size: 1.2rem;">
-                                    📧
-                                </span>
+                                <span class="contact-label">Email</span>
 
                                 <a
                                     href="mailto:youssou18drame@gmail.com"
@@ -1221,9 +1123,7 @@
                                 "
                             >
 
-                                <span style="font-size: 1.2rem;">
-                                    📍
-                                </span>
+                                <span class="contact-label">Lieu</span>
 
                                 <span>
                                     France / Paris
@@ -1242,9 +1142,7 @@
                                 "
                             >
 
-                                <span style="font-size: 1.2rem;">
-                                    💼
-                                </span>
+                                <span class="contact-label">LinkedIn</span>
 
                                 <a
                                     href="https://www.linkedin.com/in/el-hadji-youssou-drame-12022438a/"
@@ -1272,9 +1170,7 @@
                                 "
                             >
 
-                                <span style="font-size: 1.2rem;">
-                                    🐙
-                                </span>
+                                <span class="contact-label">GitHub</span>
 
                                 <a
                                     href="https://github.com/youssou18drame-crypto"
