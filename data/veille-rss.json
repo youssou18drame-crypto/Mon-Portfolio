@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:11:01.130061+00:00",
+  "updated_at": "2026-12-19T21:22:42.164609+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
-      "url": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
-      "summary": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
-      "date": "2026-12-19T14:03:00+00:00",
-      "source": "Numerama",
+      "title": "Des parents cherchent chez JouéClub les jouets aperçus sur les réseaux sociaux qui font rêver leurs enfants pour Noël, mais toutes ces publicités étaient en réa",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/des-parents-cherchent-chez-joueclub-les-jouets-apercus-sur-les-reseaux-sociaux-qui-font-rever-leurs-enfants-pour-noel-mais-toutes-ces-publicites-etaient-en-realite-generees-par-ia-n269838.html",
+      "summary": "À l'approche de Noël, des parents se rendent chez JouéClub à la recherche de jouets dont ils ont vu les publicités sur les réseaux sociaux et qui font rêver leurs enfants. Sauf que des vendeurs utilisent l'intelligence artificielle pour cré",
+      "date": "2026-12-19T20:15:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Piratage des frigos : l’ANSSI alerte sur des installations encore vulnérables en France",
-      "url": "https://www.01net.com/actualites/piratage-des-frigos-lanssi-alerte-sur-des-installations-encore-vulnerables-en-france.html",
-      "summary": "Deux mois après les cyberattaques contre les systèmes de réfrigération de supermarchés français, l'ANSSI a repéré des installations qui pourraient encore être vulnérables. Les opérateurs Internet relaient l'alerte auprès de leurs abonnés co",
-      "date": "2026-12-18T13:01:20+00:00",
-      "source": "01net",
+      "title": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa ",
+      "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
+      "summary": "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un chercheur qui a retrouvé grâce à l'IA les clés secrètes de la protection anticopie HDCP dans des ",
+      "date": "2026-12-19T17:00:00+00:00",
+      "source": "Numerama",
       "topic": "cybersecurite"
     }
   ]
