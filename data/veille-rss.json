@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:15:31.175345+00:00",
+  "updated_at": "2026-12-19T17:11:01.130061+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,10 +36,10 @@
   ],
   "articles": [
     {
-      "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses pro",
-      "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
-      "summary": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de ",
-      "date": "2026-12-19T11:00:00+00:00",
+      "title": "Mémoire des IA : comment j'ai rendu mes souvenirs indépendants de mes assistants",
+      "url": "https://www.numerama.com/tech/2404417-memoire-des-ia-comment-jai-rendu-mes-souvenirs-independants-de-mes-assistants.html",
+      "summary": "Nos assistants IA en savent de plus en plus sur nous. Comment garder la main sur cette mémoire et la partager entre plusieurs intelligences artificielles ? Depuis plusieurs mois, je teste un système maison, entre Obsidian et Hindsight.",
+      "date": "2026-12-19T14:03:00+00:00",
       "source": "Numerama",
       "topic": "ia"
     },
