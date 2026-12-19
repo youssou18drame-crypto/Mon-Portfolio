@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:17:28.191211+00:00",
+  "updated_at": "2026-12-19T12:15:31.175345+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,11 +36,11 @@
   ],
   "articles": [
     {
-      "title": "Une entreprise alimente directement un ordinateur Nvidia avec un réacteur nucléaire pour faire fonctionner une intelligence artificielle sans connexion au résea",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/une-entreprise-alimente-directement-un-ordinateur-nvidia-avec-un-reacteur-nucleaire-pour-faire-fonctionner-une-intelligence-artificielle-sans-connexion-au-reseau-electrique-n269783.html",
-      "summary": "Valar Atomics alimente un ordinateur de bureau Nvidia avec l'électricité produite par son réacteur nucléaire Ward 250 dans l'Utah, aux États-Unis, pour faire tourner un modèle d'intelligence artificielle en local sur la machine. Mieux encor",
-      "date": "2026-12-18T20:30:00+01:00",
-      "source": "Les Numériques",
+      "title": "« Je ne prends pas cette décision à la légère » : accusée de « sabotage », Anthropic va brider davantage Claude pour freiner la course à l’IA, sauf dans ses pro",
+      "url": "https://www.numerama.com/cyberguerre/2404907-je-ne-prends-pas-cette-decision-a-la-legere-accusee-de-sabotage-anthropic-va-brider-davantage-claude-pour-freiner-la-course-a-lia-sauf-dans-ses-propres-laborat.html",
+      "summary": "Depuis plusieurs semaines, des développeurs soupçonnent Claude de saboter délibérément leurs travaux de recherche en intelligence artificielle. Si Anthropic réfute ces accusations, l’entreprise américaine assume de limiter les capacités de ",
+      "date": "2026-12-19T11:00:00+00:00",
+      "source": "Numerama",
       "topic": "ia"
     },
     {
