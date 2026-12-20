@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:07:00.869018+00:00",
+  "updated_at": "2026-12-20T12:24:04.778952+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Des parents cherchent chez JouéClub les jouets aperçus sur les réseaux sociaux qui font rêver leurs enfants pour Noël, mais toutes ces publicités étaient en réa",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/des-parents-cherchent-chez-joueclub-les-jouets-apercus-sur-les-reseaux-sociaux-qui-font-rever-leurs-enfants-pour-noel-mais-toutes-ces-publicites-etaient-en-realite-generees-par-ia-n269838.html",
-      "summary": "À l'approche de Noël, des parents se rendent chez JouéClub à la recherche de jouets dont ils ont vu les publicités sur les réseaux sociaux et qui font rêver leurs enfants. Sauf que des vendeurs utilisent l'intelligence artificielle pour cré",
-      "date": "2026-12-19T20:15:00+01:00",
-      "source": "Les Numériques",
+      "title": "A Sciences Po, l’éloge de l’esprit critique : « On nous met en garde contre le risque de tout soumettre aux IA »",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/20/a-sciences-po-l-eloge-de-l-esprit-critique-on-nous-met-en-garde-contre-le-risque-de-tout-soumettre-aux-ia_6823736_4401467.html",
+      "summary": "Face à la montée de l’intelligence artificielle, l’institution revendique former des élèves capables de douter et de prendre de la distance.",
+      "date": "2026-12-20T11:00:09+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Des agents IA ratent leur piratage à cause d’un jeu de donjon, des écrans Samsung et LG laissent traîner de quoi intercepter Netflix, Anna’s Archive annonce sa ",
-      "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html",
-      "summary": "Trois actualités à retenir cette semaine dans le cyberespace, des agents IA offensifs détournés de leur attaque par un jeu de donjon piégé, un chercheur qui a retrouvé grâce à l'IA les clés secrètes de la protection anticopie HDCP dans des ",
-      "date": "2026-12-19T17:00:00+00:00",
-      "source": "Numerama",
+      "title": "Impôts, hôpitaux, supermarchés : retour sur les 10 cyberattaques qui ont marqué la France en 2026",
+      "url": "https://www.01net.com/actualites/impots-hopitaux-supermarches-retour-sur-les-10-cyberattaques-qui-ont-marque-la-france-en-2026.html",
+      "summary": "Données d'élèves, dossiers médicaux, fichiers des impôts et même des frigos des supermarchés… En 2026, les pirates n'ont rien épargné à la France. Des administrations, des hôpitaux et des entreprises privées ont été frappées tout au long de",
+      "date": "2026-12-20T11:01:16+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
