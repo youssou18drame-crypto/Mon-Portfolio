@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:24:04.778952+00:00",
+  "updated_at": "2026-12-20T21:39:18.700763+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "A Sciences Po, l’éloge de l’esprit critique : « On nous met en garde contre le risque de tout soumettre aux IA »",
-      "url": "https://www.lemonde.fr/campus/article/2026/12/20/a-sciences-po-l-eloge-de-l-esprit-critique-on-nous-met-en-garde-contre-le-risque-de-tout-soumettre-aux-ia_6823736_4401467.html",
-      "summary": "Face à la montée de l’intelligence artificielle, l’institution revendique former des élèves capables de douter et de prendre de la distance.",
-      "date": "2026-12-20T11:00:09+00:00",
-      "source": "Le Monde IA",
+      "title": "L'intelligence artificielle aide des chercheurs à retrouver 120 lignes perdues d'un texte babylonien vieux de plusieurs millénaires et bouleverse son interpréta",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/l-intelligence-artificielle-aide-des-chercheurs-a-retrouver-120-lignes-perdues-d-un-texte-babylonien-vieux-de-plusieurs-millenaires-et-bouleverse-son-interpretation-n269844.html",
+      "summary": "Des chercheurs ont retrouvé 120 lignes perdues de l'Épopée d'Erra, un texte babylonien vieux de près de trois millénaires, avec l'aide de l'intelligence artificielle. Les passages déchiffrés bouleversent l'interprétation du récit puisque Ma",
+      "date": "2026-12-20T19:15:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Impôts, hôpitaux, supermarchés : retour sur les 10 cyberattaques qui ont marqué la France en 2026",
-      "url": "https://www.01net.com/actualites/impots-hopitaux-supermarches-retour-sur-les-10-cyberattaques-qui-ont-marque-la-france-en-2026.html",
-      "summary": "Données d'élèves, dossiers médicaux, fichiers des impôts et même des frigos des supermarchés… En 2026, les pirates n'ont rien épargné à la France. Des administrations, des hôpitaux et des entreprises privées ont été frappées tout au long de",
-      "date": "2026-12-20T11:01:16+00:00",
-      "source": "01net",
+      "title": "Tout serait parti d’un jouet dans un paquet de céréales : pourquoi diable écrit-on « phishing » avec un « ph » ?",
+      "url": "https://www.numerama.com/cyberguerre/2404323-tout-serait-parti-dun-paquet-de-cereales-pourquoi-diable-ecrit-on-phishing-avec-un-ph.html",
+      "summary": "Peu savent pourquoi le mot phishing s'écrit ainsi, et l'histoire commence bien avant Internet.",
+      "date": "2026-12-20T17:15:00+00:00",
+      "source": "Numerama",
       "topic": "cybersecurite"
     }
   ]
