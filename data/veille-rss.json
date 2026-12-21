@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:44:46.245498+00:00",
+  "updated_at": "2026-12-21T15:29:47.651899+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "L'intelligence artificielle aide des chercheurs à retrouver 120 lignes perdues d'un texte babylonien vieux de plusieurs millénaires et bouleverse son interpréta",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/l-intelligence-artificielle-aide-des-chercheurs-a-retrouver-120-lignes-perdues-d-un-texte-babylonien-vieux-de-plusieurs-millenaires-et-bouleverse-son-interpretation-n269844.html",
-      "summary": "Des chercheurs ont retrouvé 120 lignes perdues de l'Épopée d'Erra, un texte babylonien vieux de près de trois millénaires, avec l'aide de l'intelligence artificielle. Les passages déchiffrés bouleversent l'interprétation du récit puisque Ma",
-      "date": "2026-12-20T19:15:00+01:00",
-      "source": "Les Numériques",
+      "title": "Les restrictions de Claude sur la recherche en IA provoquent une levée de boucliers",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
+      "summary": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants d'entreprises contestent les argu",
+      "date": "2026-12-21T14:52:05+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
-      "summary": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
-      "date": "2026-12-21T02:07:30+00:00",
-      "source": "Le Monde Pixels",
+      "title": "440 serveurs piratés par des agents IA : la réponse radicale des clouds coupés d’Internet [Sponso]",
+      "url": "https://www.numerama.com/tech/2403647-440-serveurs-pirates-par-des-agents-ia-la-reponse-radicale-des-clouds-coupes-dinternet.html",
+      "summary": "Cet article a été réalisé en collaboration avec Clarence Pour la première fois, des IA ont trouvé et exploité des failles sans aucun humain aux commandes. Face à cette menace, une réponse radicale gagne du terrain : le cloud souverain total",
+      "date": "2026-12-21T14:56:19+00:00",
+      "source": "Numerama",
       "topic": "cybersecurite"
     }
   ]
