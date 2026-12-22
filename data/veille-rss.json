@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:08:00.145753+00:00",
+  "updated_at": "2026-12-22T23:10:40.698452+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
-      "summary": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore pou",
-      "date": "2026-12-22T14:00:10+00:00",
-      "source": "Le Monde IA",
+      "title": "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entre",
+      "url": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html",
+      "summary": "En pleine polémique autour des restrictions imposées par Anthropic à son intelligence artificielle, la start-up française Mistral a dévoilé, ce 22 décembre 2026, Mistral Discovery. Une équipe de recherche qui entend rendre accessibles au pl",
+      "date": "2026-12-22T17:47:23+00:00",
+      "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
-      "summary": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d",
-      "date": "2026-12-22T13:21:58+00:00",
+      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
+      "summary": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
+      "date": "2026-12-22T19:39:22+00:00",
       "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
