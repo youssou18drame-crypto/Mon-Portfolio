@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:40:03.778925+00:00",
+  "updated_at": "2026-12-22T14:08:00.145753+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
-      "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
-      "summary": "Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà ai",
-      "date": "2026-12-21T17:40:47+00:00",
-      "source": "Numerama",
+      "title": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "summary": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore pou",
+      "date": "2026-12-22T14:00:10+00:00",
+      "source": "Le Monde IA",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+      "title": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
       "summary": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d",
-      "date": "2026-12-21T18:05:56+00:00",
+      "date": "2026-12-22T13:21:58+00:00",
       "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
