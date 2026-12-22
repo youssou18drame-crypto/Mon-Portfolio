@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:29:47.651899+00:00",
+  "updated_at": "2026-12-22T00:40:03.778925+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Les restrictions de Claude sur la recherche en IA provoquent une levée de boucliers",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/les-restrictions-de-claude-sur-la-recherche-en-ia-provoquent-une-levee-de-boucliers",
-      "summary": "La décision d'Anthropic de restreindre les capacités de Claude pour la recherche et l'entraînement des grands modèles de langage suscite de vives réactions dans l'industrie de l'IA. Chercheurs et dirigeants d'entreprises contestent les argu",
-      "date": "2026-12-21T14:52:05+00:00",
-      "source": "Le Monde Informatique",
+      "title": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
+      "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
+      "summary": "Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà ai",
+      "date": "2026-12-21T17:40:47+00:00",
+      "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "440 serveurs piratés par des agents IA : la réponse radicale des clouds coupés d’Internet [Sponso]",
-      "url": "https://www.numerama.com/tech/2403647-440-serveurs-pirates-par-des-agents-ia-la-reponse-radicale-des-clouds-coupes-dinternet.html",
-      "summary": "Cet article a été réalisé en collaboration avec Clarence Pour la première fois, des IA ont trouvé et exploité des failles sans aucun humain aux commandes. Face à cette menace, une réponse radicale gagne du terrain : le cloud souverain total",
-      "date": "2026-12-21T14:56:19+00:00",
-      "source": "Numerama",
+      "title": "Cyberattaque contre la Commission de la carte de presse : les informations personnelles de milliers de journalistes divulguées",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/21/cyberattaque-contre-la-commission-de-la-carte-de-presse-les-informations-personnelles-de-milliers-de-journalistes-divulguees_6824125_4408996.html",
+      "summary": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet d",
+      "date": "2026-12-21T18:05:56+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
