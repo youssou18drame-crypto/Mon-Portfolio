@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:05:08.430045+00:00",
+  "updated_at": "2026-12-23T13:53:27.654939+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "« GTA VI » et le personnage de Lucia, illustration de la défaite des machos du jeu vidéo",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/gta-vi-et-le-personnage-de-lucia-illustration-de-la-defaite-des-machos-du-jeu-video_6824839_4408996.html",
-      "summary": "Une poignée de militants réactionnaires et d’agitateurs professionnels dénoncent la présence d’un personnage féminin que les joueurs peuvent incarner dans le titre de Rockstar Games. Le succès planétaire du jeu montre qu’ils sont totalement",
-      "date": "2026-12-23T05:00:06+00:00",
-      "source": "Le Monde Pixels",
+      "title": "En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans",
+      "url": "https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html",
+      "summary": "Une photo de la Terre prise par la mission lunaire Apollo 8 refait surface sur les réseaux sociaux. On y voit un flash longtemps passé inaperçu qui, selon une recherche à l'aide de l'intelligence artificielle, pourrait correspondre à un ess",
+      "date": "2026-12-23T12:20:00+00:00",
+      "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
-      "summary": "Depuis vendredi, de nombreux sites de presse connaissent des perturbations à la suite d’actions malveillantes. La plupart sont liées à une attaque menée contre un même prestataire mais d’autres intrusions, concernant notamment le « Journal ",
-      "date": "2026-12-22T18:12:46+00:00",
+      "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et de fuites.",
+      "date": "2026-12-23T12:30:11+00:00",
       "source": "Le Monde IA",
       "topic": "cybersecurite"
     }
