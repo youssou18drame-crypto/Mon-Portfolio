@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:53:27.654939+00:00",
+  "updated_at": "2026-12-23T23:00:13.962052+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "En rentrant de la Lune, Apollo 8 aurait photographié un essai nucléaire chinois : une IA repère ce détail resté inaperçu pendant 58 ans",
-      "url": "https://www.numerama.com/sciences/2407001-en-rentrant-de-la-lune-apollo-8-aurait-photographie-un-essai-nucleaire-chinois-une-ia-repere-ce-detail-reste-inapercu-pendant-58-ans.html",
-      "summary": "Une photo de la Terre prise par la mission lunaire Apollo 8 refait surface sur les réseaux sociaux. On y voit un flash longtemps passé inaperçu qui, selon une recherche à l'aide de l'intelligence artificielle, pourrait correspondre à un ess",
-      "date": "2026-12-23T12:20:00+00:00",
-      "source": "Numerama",
+      "title": "Chez les créateurs de ChatGPT et Facebook, on ferait appel à des sorcières, astrologues et médiums pour obtenir des conseils magiques",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chez-les-createurs-de-chatgpt-et-facebook-on-ferait-appel-a-des-sorcieres-astrologues-et-mediums-pour-obtenir-des-conseils-magiques-n269991.html",
+      "summary": "Cinq Scorpions, un signe collectif en Cancer et un sérieux manque de feu : voilà le diagnostic livré à une équipe d'OpenAI, la maison mère de ChatGPT, par une astrologue professionnelle. Interrogé sur l'affaire, son patron Sam Altman s'est ",
+      "date": "2026-12-23T17:59:00+01:00",
+      "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-      "summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et de fuites.",
-      "date": "2026-12-23T12:30:11+00:00",
-      "source": "Le Monde IA",
+      "title": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
+      "summary": "L’individu est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels.",
+      "date": "2026-12-23T16:21:10+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
