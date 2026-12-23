@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:10:40.698452+00:00",
+  "updated_at": "2026-12-23T06:05:08.430045+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "« La science de demain ne peut pas se construire à huis clos » : alors qu’Anthropic bride Claude, le français Mistral veut mettre ses IA les plus avancées entre",
-      "url": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html",
-      "summary": "En pleine polémique autour des restrictions imposées par Anthropic à son intelligence artificielle, la start-up française Mistral a dévoilé, ce 22 décembre 2026, Mistral Discovery. Une équipe de recherche qui entend rendre accessibles au pl",
-      "date": "2026-12-22T17:47:23+00:00",
-      "source": "Numerama",
+      "title": "« GTA VI » et le personnage de Lucia, illustration de la défaite des machos du jeu vidéo",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/gta-vi-et-le-personnage-de-lucia-illustration-de-la-defaite-des-machos-du-jeu-video_6824839_4408996.html",
+      "summary": "Une poignée de militants réactionnaires et d’agitateurs professionnels dénoncent la présence d’un personnage féminin que les joueurs peuvent incarner dans le titre de Rockstar Games. Le succès planétaire du jeu montre qu’ils sont totalement",
+      "date": "2026-12-23T05:00:06+00:00",
+      "source": "Le Monde Pixels",
       "topic": "ia"
     },
     {
-      "title": "Victime d’une cyberattaque, la Commission de la carte de presse reconnaît une fuite de données et appelle les journalistes à la vigilance",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/victime-d-une-cyberattaque-la-commission-de-la-carte-de-presse-reconnait-une-fuite-de-donnees-et-appelle-les-journalistes-a-la-vigilance_6824562_4408996.html",
-      "summary": "La Commission de la carte d’identité des journalistes professionnels a confirmé, mardi 22 décembre, avoir subi une intrusion. Le parquet de Paris a ouvert une enquête pour « atteintes à un système de traitement automatisé de données ».",
-      "date": "2026-12-22T19:39:22+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Cyberattaques dans les médias français : « Le JDD », « Charlie Hebdo » et « L’Humanité » parmi les nombreux titres touchés",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/22/cyberattaques-dans-les-medias-francais-le-jdd-charlie-hebdo-et-l-humanite-parmi-les-nombreux-titres-touches_6824555_4408996.html",
+      "summary": "Depuis vendredi, de nombreux sites de presse connaissent des perturbations à la suite d’actions malveillantes. La plupart sont liées à une attaque menée contre un même prestataire mais d’autres intrusions, concernant notamment le « Journal ",
+      "date": "2026-12-22T18:12:46+00:00",
+      "source": "Le Monde IA",
       "topic": "cybersecurite"
     }
   ]
