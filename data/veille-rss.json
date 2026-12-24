@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:11:30.023279+00:00",
+  "updated_at": "2026-12-24T13:57:23.082251+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Joyeux Noël avec Claude : Anthropic fait un beau cadeau de fin d’année aux utilisateurs de son IA",
-      "url": "https://www.01net.com/actualites/joyeux-noel-avec-claude-anthropic-fait-un-beau-cadeau-de-fin-dannee-aux-utilisateurs-de-son-ia.html",
-      "summary": "Pour les fêtes de fin d’année, Anthropic double temporairement les quotas d’utilisation de Claude pour les abonnés de ses offres payantes, du 21 décembre au 3 janvier. Une opération qui ne concerne toutefois pas tous les utilisateurs et qui",
-      "date": "2026-12-24T06:00:32+00:00",
-      "source": "01net",
+      "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
+      "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
+      "summary": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant achevé leur migration vers Apple Silicon peuvent être concernées, notamme",
+      "date": "2026-12-24T13:30:00+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html",
-      "summary": "OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d’IA dédié à la cybersécurité. Presque autonome, il a déjà débusqué des failles critiques sur de nombreux appareils.",
-      "date": "2026-12-23T16:53:00+01:00",
-      "source": "Les Numériques",
+      "title": "Cyberattaque chez Cegid : des milliers d’entreprises confrontées à des problèmes de paiement",
+      "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html",
+      "summary": "Des entreprises avaient simplement relié leur compte Qonto à leur comptabilité. Le lyonnais Cegid, qui leur sert de passerelle, s'est fait pirater, et quelque 22 000 clients de la néobanque se retrouvent débranchés en pleine clôture des com",
+      "date": "2026-12-24T12:00:14+00:00",
+      "source": "01net",
       "topic": "cybersecurite"
     }
   ]
