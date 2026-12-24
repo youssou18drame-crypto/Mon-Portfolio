@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:00:13.962052+00:00",
+  "updated_at": "2026-12-24T06:11:30.023279+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Chez les créateurs de ChatGPT et Facebook, on ferait appel à des sorcières, astrologues et médiums pour obtenir des conseils magiques",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chez-les-createurs-de-chatgpt-et-facebook-on-ferait-appel-a-des-sorcieres-astrologues-et-mediums-pour-obtenir-des-conseils-magiques-n269991.html",
-      "summary": "Cinq Scorpions, un signe collectif en Cancer et un sérieux manque de feu : voilà le diagnostic livré à une équipe d'OpenAI, la maison mère de ChatGPT, par une astrologue professionnelle. Interrogé sur l'affaire, son patron Sam Altman s'est ",
-      "date": "2026-12-23T17:59:00+01:00",
-      "source": "Les Numériques",
+      "title": "Joyeux Noël avec Claude : Anthropic fait un beau cadeau de fin d’année aux utilisateurs de son IA",
+      "url": "https://www.01net.com/actualites/joyeux-noel-avec-claude-anthropic-fait-un-beau-cadeau-de-fin-dannee-aux-utilisateurs-de-son-ia.html",
+      "summary": "Pour les fêtes de fin d’année, Anthropic double temporairement les quotas d’utilisation de Claude pour les abonnés de ses offres payantes, du 21 décembre au 3 janvier. Une opération qui ne concerne toutefois pas tous les utilisateurs et qui",
+      "date": "2026-12-24T06:00:32+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
-      "summary": "L’individu est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels.",
-      "date": "2026-12-23T16:21:10+00:00",
-      "source": "Le Monde Pixels",
+      "title": "OpenAI lance une nouvelle IA qui traque les failles de sécurité : voici ce que GPT-6.2 Cyber a déjà découvert",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/openai-lance-une-nouvelle-ia-qui-traque-les-failles-de-securite-voici-ce-que-gpt-6-2-cyber-a-deja-decouvert-n269974.html",
+      "summary": "OpenAI a dévoilé GPT-6.2 Cyber, son nouvel outil d’IA dédié à la cybersécurité. Presque autonome, il a déjà débusqué des failles critiques sur de nombreux appareils.",
+      "date": "2026-12-23T16:53:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
