@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:57:23.082251+00:00",
+  "updated_at": "2026-12-24T22:58:37.706861+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "OpenAI met fin au support de ChatGPT et Codex sur les Mac Intel",
-      "url": "https://www.lemondeinformatique.fr/applications-developpement/openai-met-fin-au-support-de-chatgpt-et-codex-sur-les-mac-intel",
-      "summary": "À compter du 15 janvier 2027, OpenAI ne garantira plus la compatibilité de ses logiciels avec les Mac Intel ni la correction des anomalies. Même les entreprises ayant achevé leur migration vers Apple Silicon peuvent être concernées, notamme",
-      "date": "2026-12-24T13:30:00+00:00",
+      "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
+      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
+      "summary": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite également soumettre leurs a",
+      "date": "2026-12-24T14:17:25+00:00",
       "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaque chez Cegid : des milliers d’entreprises confrontées à des problèmes de paiement",
-      "url": "https://www.01net.com/actualites/cyberattaque-chez-cegid-des-milliers-dentreprises-confrontees-a-des-problemes-de-paiement.html",
-      "summary": "Des entreprises avaient simplement relié leur compte Qonto à leur comptabilité. Le lyonnais Cegid, qui leur sert de passerelle, s'est fait pirater, et quelque 22 000 clients de la néobanque se retrouvent débranchés en pleine clôture des com",
-      "date": "2026-12-24T12:00:14+00:00",
-      "source": "01net",
+      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+      "summary": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agen",
+      "date": "2026-12-24T18:58:46+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
