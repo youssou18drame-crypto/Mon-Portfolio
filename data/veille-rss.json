@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:53:11.757913+00:00",
+  "updated_at": "2026-12-25T22:58:39.422539+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -44,11 +44,11 @@
       "topic": "ia"
     },
     {
-      "title": "Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’une puissance étrangère »",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
-      "summary": "La direction générale de la sécurité intérieure (DGSI) a été saisie par la section cyber du parquet de Paris afin d’enquêter sur les connexions malveillantes au système d’information de gestion des téléphones mobiles professionnels des agen",
-      "date": "2026-12-24T18:58:46+00:00",
-      "source": "Le Monde Pixels",
+      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+      "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'a",
+      "date": "2026-12-25T15:27:38+00:00",
+      "source": "Le Monde Informatique",
       "topic": "cybersecurite"
     }
   ]
