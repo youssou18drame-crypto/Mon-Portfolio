@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:07:09.045066+00:00",
+  "updated_at": "2026-12-25T13:53:11.757913+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,11 +36,11 @@
   ],
   "articles": [
     {
-      "title": "Sam Altman propose une agence fédérale pour limiter les capacités des IA les plus avancées",
-      "url": "https://www.lemondeinformatique.fr/it-direction/sam-altman-propose-une-agence-federale-pour-limiter-les-capacites-des-ia-les-plus-avancees",
-      "summary": "Les laboratoires développant les modèles d'IA les plus avancés devraient démontrer leur capacité à en maîtriser les risques avant de franchir certains seuils de performance. Le directeur général d'OpenAI souhaite également soumettre leurs a",
-      "date": "2026-12-24T14:17:25+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Scandale des puces Nvidia : une affaire à 13 milliards de dollars dans le viseur de la justice",
+      "url": "https://www.01net.com/actualites/scandale-des-puces-nvidia-une-affaire-a-13-milliards-de-dollars-dans-le-viseur-de-la-justice.html",
+      "summary": "À Singapour, Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine, doit faire face à deux chefs d'accusation. Une nouvelle affaire qui ravive les tensions autour des exportations de semi-conducteurs américains.",
+      "date": "2026-12-25T07:08:55+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
