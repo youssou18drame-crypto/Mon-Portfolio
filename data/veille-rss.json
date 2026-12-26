@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:11:23.544423+00:00",
+  "updated_at": "2026-12-26T21:54:17.513587+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,10 +36,10 @@
   ],
   "articles": [
     {
-      "title": "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
-      "url": "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
-      "summary": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication.",
-      "date": "2026-12-26T11:33:26+00:00",
+      "title": "Révélation choc chez OpenAI : un salarié a encouragé le mariage de deux IA, il a même promis d’y aller !",
+      "url": "https://www.01net.com/actualites/revelation-choc-chez-openai-un-salarie-a-encourage-le-mariage-de-deux-ia-il-a-meme-promis-dy-aller.html",
+      "summary": "Il a autant fait parler de lui qu'un mariage people, et voici : l'union entre deux IA d'OpenAI avait un soutien humain. Un salarié de l'entreprise leur a écrit toute la journée, a promis de venir, et raconte même avoir bu un verre à la noce",
+      "date": "2026-12-26T17:27:21+00:00",
       "source": "01net",
       "topic": "ia"
     },
