@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:57:42.347735+00:00",
+  "updated_at": "2026-12-26T13:11:23.544423+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Scandale des puces Nvidia : une affaire à 13 milliards de dollars dans le viseur de la justice",
-      "url": "https://www.01net.com/actualites/scandale-des-puces-nvidia-une-affaire-a-13-milliards-de-dollars-dans-le-viseur-de-la-justice.html",
-      "summary": "À Singapour, Megaspeed, soupçonnée d'avoir détourné des puces Nvidia vers la Chine, doit faire face à deux chefs d'accusation. Une nouvelle affaire qui ravive les tensions autour des exportations de semi-conducteurs américains.",
-      "date": "2026-12-25T07:08:55+00:00",
+      "title": "Il installe une IA sur une calculatrice Casio, mais elle ne sait même pas calculer",
+      "url": "https://www.01net.com/actualites/il-installe-une-ia-sur-une-calculatrice-casio-mais-elle-ne-sait-meme-pas-calculer.html",
+      "summary": "Un développeur a logé un modèle de langage complet, dictionnaire compris, dans 98 Ko : la mémoire d'une calculatrice de lycée. La bête converse en anglais, distribue des piques et refuse obstinément la moindre multiplication.",
+      "date": "2026-12-26T11:33:26+00:00",
       "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
-      "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
-      "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à l'a",
-      "date": "2026-12-25T15:27:38+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Pas de répit pour les PV : malgré le piratage du site des amendes et l’impossibilité de payer en ligne, la majoration court toujours",
+      "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html",
+      "summary": "Le paiement en ligne des amendes est suspendu depuis le 24 décembre 2026, après la diffusion de données liées à 2,7 millions de contraventions. Les délais de paiement, eux, n'ont pas bougé.",
+      "date": "2026-12-26T07:58:13+00:00",
+      "source": "Numerama",
       "topic": "cybersecurite"
     }
   ]
