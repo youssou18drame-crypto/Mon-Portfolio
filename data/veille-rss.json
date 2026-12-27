@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:24:32.985666+00:00",
+  "updated_at": "2026-12-27T22:19:50.710238+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "Il trouve l'avocat trop cher et prépare le procès de sa femme avec ChatGPT : le tribunal condamne l'assurance à rembourser toute l'opération",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-trouve-l-avocat-trop-cher-et-prepare-le-proces-de-sa-femme-avec-chatgpt-le-tribunal-condamne-l-assurance-a-rembourser-toute-l-operation-420-n270006.html",
-      "summary": "Un avocat coûtait trop cher, alors il a ouvert ChatGPT. Face à une grande compagnie d'assurance qui refusait de rembourser l'opération de sa femme, ce mari a monté le dossier avec l'aide de l'IA, l'a défendu devant le tribunal et a obtenu l",
-      "date": "2026-12-27T12:45:00+01:00",
-      "source": "Les Numériques",
+      "title": "Son coût est l’un des indicateurs les plus scrutés par les géants de l’IA : c’est quoi, l’inférence ?",
+      "url": "https://www.numerama.com/tech/2407275-son-cout-obsede-les-geants-de-lia-cest-quoi-linference.html",
+      "summary": "À chaque réponse de ChatGPT, de Claude ou du Chat de Mistral, des puces se mettent au travail dans un data center. Cette étape discrète, appelée inférence, est devenue l'un des grands enjeux économiques de l'IA.",
+      "date": "2026-12-27T16:35:00+00:00",
+      "source": "Numerama",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques : les 7 tendances qui risquent de faire de 2027 un cauchemar",
-      "url": "https://www.01net.com/actualites/cyberattaques-les-7-tendances-qui-risquent-de-faire-de-2027-un-cauchemar.html",
-      "summary": "L'année à venir s'annonce pleine de défis pour le monde de la cybersécurité. Les experts interrogés par 01net dessinent une année 2027 sous tension, qui sera marquée par l'IA, les arnaques personnalisées et des attaques à répétition sur nos",
-      "date": "2026-12-27T11:01:57+00:00",
+      "title": "Un pirate s’est infiltré dans les coulisses du Web : tous les mots de passe ont été réinitialisés",
+      "url": "https://www.01net.com/actualites/un-pirate-sest-infiltre-dans-les-coulisses-du-web-tous-les-mots-de-passe-ont-ete-reinitialises.html",
+      "summary": "L'outil qui signale les erreurs des sites du monde entier en contenait une, autrement plus grave. Un pirate s'en est servi pour entrer chez l'organisme qui le propose, et copier l'annuaire de ses comptes.",
+      "date": "2026-12-27T17:27:27+00:00",
       "source": "01net",
       "topic": "cybersecurite"
     }
