@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:19:50.710238+00:00",
+  "updated_at": "2026-12-28T06:43:04.268927+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -44,11 +44,11 @@
       "topic": "ia"
     },
     {
-      "title": "Un pirate s’est infiltré dans les coulisses du Web : tous les mots de passe ont été réinitialisés",
-      "url": "https://www.01net.com/actualites/un-pirate-sest-infiltre-dans-les-coulisses-du-web-tous-les-mots-de-passe-ont-ete-reinitialises.html",
-      "summary": "L'outil qui signale les erreurs des sites du monde entier en contenait une, autrement plus grave. Un pirate s'en est servi pour entrer chez l'organisme qui le propose, et copier l'annuaire de ses comptes.",
-      "date": "2026-12-27T17:27:27+00:00",
-      "source": "01net",
+      "title": "\"Nous regrettons sincèrement cet incident” : Mistral, le ChatGPT français, a été piraté",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirate-n270072.html",
+      "summary": "Des clients de Mistral lui avaient confié du code, des documents, des conversations. Le 24 décembre, ils ont appris qu'un intrus avait pénétré dans leurs espaces de travail début novembre ; l'entreprise, incapable de dire ce qu'il a emporté",
+      "date": "2026-12-28T06:45:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
