@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:13:43.206441+00:00",
+  "updated_at": "2026-12-29T20:00:03.979445+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis-n270094.html",
-      "summary": "Face à un patient qui insiste sur son refus de se faire soigner, les IA comme ChatGPT, Claude et Gemini abandonnent leurs conseils médicaux fiables, même lors d’une urgence vitale.",
-      "date": "2026-12-28T14:43:00+01:00",
+      "title": "Intelligence artificielle : le PDG de Microsoft doute de ses bienfaits et donne 5 pistes pour la rendre vraiment utile",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/intelligence-artificielle-le-pdg-de-microsoft-doute-de-ses-bienfaits-et-donne-5-pistes-pour-la-rendre-vraiment-utile-n270152.html",
+      "summary": "Alors que Microsoft intègre Copilot partout, son PDG Satya Nadella confie douter des bienfaits de l’intelligence artificielle pour l’humanité dans un long plaidoyer sur les réseaux sociaux.",
+      "date": "2026-12-29T16:53:00+01:00",
       "source": "Les Numériques",
       "topic": "ia"
     },
     {
-      "title": "La Poste Mobile : une cyberattaque expose les données de ses clients, une vague d’arnaques s’annonce",
-      "url": "https://www.01net.com/actualites/la-poste-mobile-une-cyberattaque-expose-les-donnees-de-ses-clients-une-vague-darnaques-sannonce.html",
-      "summary": "Un prestataire de La Poste Mobile a été victime d’une cyberattaque ayant exposé les données personnelles de clients, notamment leurs coordonnées et des informations sur leurs commandes. Cette fuite de données risque d'aboutir à des campagne",
-      "date": "2026-12-28T18:02:05+00:00",
+      "title": "Cyberattaque chez Sephora : les clients français appelés à la plus grande vigilance",
+      "url": "https://www.01net.com/actualites/cyberattaque-chez-sephora-les-clients-francais-appeles-a-la-plus-grande-vigilance.html",
+      "summary": "Un prestataire de Sephora a été victime d’une cyberattaque entraînant la fuite de données personnelles de certains clients français. L’entreprise les appelle à la vigilance face aux risques de phishing et aux potentielles tentatives d’arnaq",
+      "date": "2026-12-29T17:13:46+00:00",
       "source": "01net",
       "topic": "cybersecurite"
     }
