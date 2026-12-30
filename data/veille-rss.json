@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:00:03.979445+00:00",
+  "updated_at": "2026-12-30T06:35:08.293086+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Intelligence artificielle : le PDG de Microsoft doute de ses bienfaits et donne 5 pistes pour la rendre vraiment utile",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/intelligence-artificielle-le-pdg-de-microsoft-doute-de-ses-bienfaits-et-donne-5-pistes-pour-la-rendre-vraiment-utile-n270152.html",
-      "summary": "Alors que Microsoft intègre Copilot partout, son PDG Satya Nadella confie douter des bienfaits de l’intelligence artificielle pour l’humanité dans un long plaidoyer sur les réseaux sociaux.",
-      "date": "2026-12-29T16:53:00+01:00",
-      "source": "Les Numériques",
+      "title": "PlayStation : Sony s’autorise à entraîner ses IA avec vos données personnelles, et vous ne pouvez pas refuser",
+      "url": "https://www.01net.com/actualites/playstation-sony-sautorise-a-entrainer-ses-ia-avec-vos-donnees-personnelles-et-vous-ne-pouvez-pas-refuser.html",
+      "summary": "Sans tambour ni trompette, et surtout avec près de trois mois de retard, Sony vient d’informer les joueurs PlayStation d’une mise à jour majeure de sa politique de confidentialité. Le constructeur s’ouvre désormais la porte à l’utilisation ",
+      "date": "2026-12-30T06:32:07+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaque chez Sephora : les clients français appelés à la plus grande vigilance",
-      "url": "https://www.01net.com/actualites/cyberattaque-chez-sephora-les-clients-francais-appeles-a-la-plus-grande-vigilance.html",
-      "summary": "Un prestataire de Sephora a été victime d’une cyberattaque entraînant la fuite de données personnelles de certains clients français. L’entreprise les appelle à la vigilance face aux risques de phishing et aux potentielles tentatives d’arnaq",
-      "date": "2026-12-29T17:13:46+00:00",
-      "source": "01net",
+      "title": "Il a piraté Google à Noël et volé du code de l'IA Gemini : l'entreprise cherche encore qui il est",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-a-pirate-google-a-noel-et-vole-du-code-de-l-ia-gemini-l-entreprise-cherche-encore-qui-il-est-n270158.html",
+      "summary": "On ignore son nom, son visage et pour qui il travaille, mais on sait avec quoi il est reparti de chez Google à Noël : du code de deux intelligences artificielles maison. Le géant américain assure que vos données sont à l'abri ; sur le détai",
+      "date": "2026-12-30T07:00:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
