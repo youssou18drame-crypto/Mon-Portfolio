@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:35:08.293086+00:00",
+  "updated_at": "2026-12-30T19:36:38.018278+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "PlayStation : Sony s’autorise à entraîner ses IA avec vos données personnelles, et vous ne pouvez pas refuser",
-      "url": "https://www.01net.com/actualites/playstation-sony-sautorise-a-entrainer-ses-ia-avec-vos-donnees-personnelles-et-vous-ne-pouvez-pas-refuser.html",
-      "summary": "Sans tambour ni trompette, et surtout avec près de trois mois de retard, Sony vient d’informer les joueurs PlayStation d’une mise à jour majeure de sa politique de confidentialité. Le constructeur s’ouvre désormais la porte à l’utilisation ",
-      "date": "2026-12-30T06:32:07+00:00",
-      "source": "01net",
+      "title": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
+      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande",
+      "summary": "Antonio Neri, PDG de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Le dirigeant s'interroge en revanche sur la capacité des investisseurs à financer les datacenters, alo",
+      "date": "2026-12-30T14:58:45+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "Il a piraté Google à Noël et volé du code de l'IA Gemini : l'entreprise cherche encore qui il est",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-a-pirate-google-a-noel-et-vole-du-code-de-l-ia-gemini-l-entreprise-cherche-encore-qui-il-est-n270158.html",
-      "summary": "On ignore son nom, son visage et pour qui il travaille, mais on sait avec quoi il est reparti de chez Google à Noël : du code de deux intelligences artificielles maison. Le géant américain assure que vos données sont à l'abri ; sur le détai",
-      "date": "2026-12-30T07:00:00+01:00",
-      "source": "Les Numériques",
+      "title": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
+      "summary": "La brigade de lutte contre la cybercriminalité (BL2C) est chargée depuis le 22 décembre de ces investigations, et la section cybercriminalité du parquet de Paris, après la plainte de Canal+, a joint le 25 décembre les faits concernant le se",
+      "date": "2026-12-30T16:15:01+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
