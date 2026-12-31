@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:36:38.018278+00:00",
+  "updated_at": "2026-12-31T06:29:04.496877+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "Bulle de l'IA : le PDG de HPE s'inquiète davantage des financements que de la demande",
-      "url": "https://www.lemondeinformatique.fr/infrastructure-cloud/bulle-de-l-ia-le-pdg-de-hpe-s-inquiete-davantage-des-financements-que-de-la-demande",
-      "summary": "Antonio Neri, PDG de Hewlett Packard Enterprise, anticipe une forte demande en infrastructures d'intelligence artificielle jusqu'en 2030. Le dirigeant s'interroge en revanche sur la capacité des investisseurs à financer les datacenters, alo",
-      "date": "2026-12-30T14:58:45+00:00",
-      "source": "Le Monde Informatique",
+      "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
+      "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
+      "summary": "Le juge Barry Clarke, président des Employment Tribunals d'Angleterre et du pays de Galles, en a eu marre des demandes de procédures rédigées par l'intelligence artificielle par des justiciables. Il a publié ce 21 décembre un guide complet ",
+      "date": "2026-12-31T06:05:33+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaque d’Isoskèle : la justice ouvre une enquête sur l’attaque ayant touché la filiale de La Poste et prestataire de Canal+",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/30/cyberattaque-d-isoskele-la-justice-ouvre-une-enquete-sur-l-attaque-ayant-touche-la-filiale-de-la-poste-et-prestataire-de-canal_6826614_3234.html",
-      "summary": "La brigade de lutte contre la cybercriminalité (BL2C) est chargée depuis le 22 décembre de ces investigations, et la section cybercriminalité du parquet de Paris, après la plainte de Canal+, a joint le 25 décembre les faits concernant le se",
-      "date": "2026-12-30T16:15:01+00:00",
-      "source": "Le Monde Pixels",
+      "title": "“Il faudra encore accepter ces interruptions temporaires” : face aux cyberattaques, Lecornu prévient que d'autres services de l'État pourront être coupés",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
+      "summary": "Payer une amende, consulter un plan cadastral, suivre les travaux des députés : en six jours, ces gestes banals se sont heurtés à des pages muettes. Le Premier ministre prévient que cela se reproduira, et il explique pourquoi.",
+      "date": "2026-12-31T06:45:00+01:00",
+      "source": "Les Numériques",
       "topic": "cybersecurite"
     }
   ]
