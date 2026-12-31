@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:29:04.496877+00:00",
+  "updated_at": "2026-12-31T19:53:33.166050+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,19 +36,19 @@
   ],
   "articles": [
     {
-      "title": "« Ne dites pas ce que je veux entendre » : ce juge britannique en a marre de l’IA, mais donne ses conseils pour bien l’utiliser",
-      "url": "https://www.01net.com/actualites/ne-dites-pas-ce-que-je-veux-entendre-ce-juge-britannique-en-a-marre-de-lia-mais-donne-ses-conseils-pour-bien-lutiliser.html",
-      "summary": "Le juge Barry Clarke, président des Employment Tribunals d'Angleterre et du pays de Galles, en a eu marre des demandes de procédures rédigées par l'intelligence artificielle par des justiciables. Il a publié ce 21 décembre un guide complet ",
-      "date": "2026-12-31T06:05:33+00:00",
-      "source": "01net",
+      "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+      "summary": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux, et 92 % en utilisent ",
+      "date": "2026-12-31T14:45:00+00:00",
+      "source": "Le Monde Informatique",
       "topic": "ia"
     },
     {
-      "title": "“Il faudra encore accepter ces interruptions temporaires” : face aux cyberattaques, Lecornu prévient que d'autres services de l'État pourront être coupés",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/il-faudra-encore-accepter-ces-interruptions-temporaires-face-aux-cyberattaques-lecornu-previent-que-d-autres-services-de-l-etat-pourront-etre-coupes-n270200.html",
-      "summary": "Payer une amende, consulter un plan cadastral, suivre les travaux des députés : en six jours, ces gestes banals se sont heurtés à des pages muettes. Le Premier ministre prévient que cela se reproduira, et il explique pourquoi.",
-      "date": "2026-12-31T06:45:00+01:00",
-      "source": "Les Numériques",
+      "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
+      "summary": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus bre",
+      "date": "2026-12-31T17:50:22+00:00",
+      "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
   ]
