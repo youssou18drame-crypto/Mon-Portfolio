@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:59:15.750368+00:00",
+  "updated_at": "2027-01-01T19:54:38.266893+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -36,18 +36,18 @@
   ],
   "articles": [
     {
-      "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
-      "url": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
-      "summary": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux, et 92 % en utilisent ",
-      "date": "2026-12-31T14:45:00+00:00",
-      "source": "Le Monde Informatique",
+      "title": "Des chercheurs développent une IA capable d’anticiper les risques cardiovasculaires",
+      "url": "https://www.01net.com/actualites/des-chercheurs-developpent-une-ia-capable-danticiper-les-risques-cardiovasculaires.html",
+      "summary": "Des chercheurs ont développé un nouvel outil d'intelligence artificielle capable de détecter des signes précoces de maladies cardiovasculaires. Une technologie qui pourrait aider les médecins à anticiper certains risques plusieurs années av",
+      "date": "2027-01-01T16:52:23+00:00",
+      "source": "01net",
       "topic": "ia"
     },
     {
-      "title": "Cyberattaques : des hackeurs interpellent le ministre de l’intérieur en piratant le site de la ville de Bourges",
+      "title": "Cyberattaques : des hackeurs provoquent le ministre de l’intérieur, Laurent Nuñez, en piratant le site de la ville de Bourges",
       "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
-      "summary": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre de l’Intérieur.",
-      "date": "2027-01-01T06:45:08+00:00",
+      "summary": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre.",
+      "date": "2027-01-01T06:45:06+00:00",
       "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
