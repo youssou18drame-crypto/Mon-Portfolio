@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T19:53:33.166050+00:00",
+  "updated_at": "2027-01-01T06:59:15.750368+00:00",
   "feeds": [
     {
       "name": "Le Monde Informatique",
@@ -44,10 +44,10 @@
       "topic": "ia"
     },
     {
-      "title": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-      "url": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-      "summary": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus bre",
-      "date": "2026-12-31T17:50:22+00:00",
+      "title": "Cyberattaques : des hackeurs interpellent le ministre de l’intérieur en piratant le site de la ville de Bourges",
+      "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-des-hackeurs-interpellent-le-ministre-de-l-interieur-en-piratant-le-site-de-la-ville-de-bourges_6827280_4408996.html",
+      "summary": "« Salut Laurent Nuñez, c’est ici que tu as grandi ? », pouvait-on lire pendant plusieurs heures sur la page d’accueil du site, dans un message s’adressant directement au ministre de l’Intérieur.",
+      "date": "2027-01-01T06:45:08+00:00",
       "source": "Le Monde Pixels",
       "topic": "cybersecurite"
     }
